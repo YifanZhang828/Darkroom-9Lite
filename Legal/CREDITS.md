@@ -1,6 +1,6 @@
 # Credits
 
-**Darkroom 9Lite V1.000 by Y.Zhang** · [Terms of use](../LICENSE)
+**Darkroom 9Lite V1.01 by Y.Zhang** · Leica M9 / M9-P / M-E (Typ 220) · [Terms of use](../LICENSE)
 
 Darkroom 9Lite is a streamlined edition of Darkroom 9 v3.31. It keeps the M9’s familiar controls and makes everyday shooting easier.
 
@@ -13,6 +13,8 @@ Thanks to ROIKIMI (LiJianle) for **Pro Max v1.3**, the foundation of Darkroom 9.
 Parts of the build tools, simulator and camera modifications are © 2026 ROIKIMI and retain their [MIT license](Third-Party-Licenses/LICENSE-M9.txt). This applies to the original files and the corresponding parts of mixed files. The reference revision is 4c8c9981db8438f02c850ddb28286f6564b707b6.
 
 The lens identification table was cross-checked with the camera and adapted from the MIT-licensed leica-m9 lens work (RyanYuFish and ROIKIMI). The two image writers use a shared Darkroom 9 directory extension.
+
+The playback fix for pending JPEGs was adapted from Darkroom 9 v3.32. The Lite branch remains based on Darkroom 9 v3.31.
 
 ## Film references
 

@@ -115,3 +115,8 @@ html:not(.js) .nojs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));g
 @media(max-width:395px){.top summary svg{display:none}.brand{font-size:1.06rem}.hero h1{font-size:clamp(2.15rem,11vw,2.8rem)}.langs{width:88vw}.top summary{font-size:.79rem}.actions .btn{flex:1 1 auto}.top summary:after{margin-right:0}.langs a{font-size:.85rem}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
 @media print{.top nav,.top details,.swatches,.actions,footer .langlinks,.quicklinks{display:none}body{background:white}.block{padding:24px 0}.hero{padding:20px 0}figure,.risk,.checks,h2,h3,.notes{break-inside:avoid}a{text-decoration:none}}
+.revision{border-top:1px solid var(--line);padding:30px 0 40px;display:grid;grid-template-columns:.87fr 1.13fr;gap:clamp(26px,4vw,62px);align-items:start}
+.revision b{color:var(--red);font:650 .85rem/1.3 var(--mono)}
+.revision h2{font-size:clamp(1.35rem,2.05vw,1.82rem);letter-spacing:-.02em;line-height:1.28;margin:8px 0 0}
+.revision p{margin:0;color:var(--dim);line-height:1.72}
+@media(max-width:760px){.revision{grid-template-columns:1fr;gap:12px;padding:22px 0 26px}}

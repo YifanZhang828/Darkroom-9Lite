@@ -1,49 +1,53 @@
-# Darkroom 9Lite V1.000 · Leica M9
+# Darkroom 9Lite V1.01 · Leica M9 / M9-P / M-E (Typ 220)
 
-**[Firmware ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-Firmware.zip)** · [Manuals ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-Manuals.zip) · [Checksums](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-SHA256SUMS.txt) · [Release](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.000)
+**[Firmware ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.01/Darkroom-9-Lite-V1.01-Firmware.zip)** · [Manuals ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.01/Darkroom-9-Lite-V1.01-Manuals.zip) · [Checksums](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.01/Darkroom-9-Lite-V1.01-SHA256SUMS.txt) · [Release](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.01)
 
-Darkroom 9Lite is a streamlined edition of Darkroom 9 v3.31. It keeps the M9’s familiar controls and makes everyday shooting easier. **Tested on a Leica M9**
+Darkroom 9Lite is a streamlined edition of Darkroom 9 v3.31. It keeps the M9’s familiar controls and makes everyday shooting easier. **V1.01 passed testing on a Leica M9**
 
-Darkroom 9Lite 在 Darkroom 9 v3.31 的基础上精简而来。它延续了徕卡 M9 熟悉的操作方式，把改进集中在日常拍摄上。 **已在徕卡 M9 上实机测试**
+Darkroom 9Lite 在 Darkroom 9 v3.31 的基础上精简而来。它延续了徕卡 M9 熟悉的操作方式，把改进集中在日常拍摄上。 **V1.01 已通过徕卡 M9 实机测试**
+
+V1.01 passed testing on a Leica M9. The M9-P and M-E (Typ 220) use the same Leica 1.216 firmware. Separate V1.01 camera tests have yet to be reported for those two bodies.
+
+V1.01 已通过徕卡 M9 实机测试。M9-P 和 M-E (Typ 220) 与 M9 共用徕卡 1.216 固件，本版尚无这两款机身的单独实测记录。
 
 ## Before updating
 
-For the original colour Leica M9 only. Installation can cause data loss or leave the camera unable to start. Do not use on a Monochrom, M-E or any other model. Verification establishes file integrity only.
+For Leica M9, M9-P and M-E (Typ 220). Do not install on M-E (Typ 240), M Monochrom or any other model. Updating can cause data loss or prevent startup. Verification confirms file integrity only.
 
-This is the first independent Lite release. It has its own version number. Keep the full edition’s files and the Lite files on separate cards. Factory firmware is 1.216. Lite uses its own numbering and the updater shows 1.000. Stop if another number appears or the confirmation screen is missing.
+Zooming or panning while the card light is on now keeps the look of that frame. This works with all six looks in JPG and DNG + JPG. The preview may appear soft. For fine detail, wait for the light to go out, switch to another image and return. DNG-only playback and photos taken with film simulation off work as before. Factory firmware is 1.216. Lite uses its own numbering and the updater shows 1.010. Stop if another number appears or the confirmation screen is missing.
 
 If you are moving from the full edition, finish any active roll first. Back up photos and settings, disconnect USB and fully charge the battery. Keep a verified factory 1.216 file separately. Use a reliable SDHC card, preferably 8-32 GB. Formatting erases the card.
 
-Extract the package. In Start.html select the extracted M9-1_000.UPD. After it passes, copy only that firmware file to the root of the card alongside DCIM. Keep its name. Check the copy on the card and compare the public key fingerprint with an independent source. Stop if verification fails.
+Extract the package. In Start.html select the extracted M9-1_010.UPD. After it passes, copy only that firmware file to the root of the card alongside DCIM. Keep its name. Check the copy on the card and compare the public key fingerprint with an independent source. Stop if verification fails.
 
-Read [Installation and use](../Manuals/English/Darkroom-9-Lite-V1.000-Installation-and-Use-en.pdf) before switching the camera on. After an interrupted update the camera may no longer read firmware. A copy of the factory file cannot guarantee recovery.
+Read [Installation and use](../Manuals/English/Darkroom-9-Lite-V1.01-Installation-and-Use-en.pdf) before switching the camera on. After an interrupted update the camera may no longer read firmware. A copy of the factory file cannot guarantee recovery.
 
 ## 核对文件
 
-仅适用于初代彩色 Leica M9。更新可能造成数据丢失或机身无法启动。勿用于 M9 Monochrom、M-E 或其他机型。校验通过只能证明文件一致。
+适用机型为 Leica M9、M9-P 和 M-E (Typ 220)。请勿用于 M-E (Typ 240)、M Monochrom 或其他机型。刷写可能导致数据丢失或无法开机。校验只能确认文件完整。
 
-这是 Lite 首个独立版本，采用单独的版本号。完整版与 Lite 的升级文件请分卡存放。 原厂版本号为 1.216，Lite 的更新提示为 1.000。两者独立编号。看到其他版本号或没有出现更新确认页时，请停止操作。
+写卡灯还亮着时，放大或平移照片仍会显示这张照片的胶片效果。六款胶片都适用，支持 JPG 和 DNG + JPG。预览可能暂时偏软。要检查细节，请等灯熄灭，切到另一张再切回来。单拍 DNG 或关闭胶片模拟时，回放方式不变。 原厂版本号为 1.216，Lite 的更新提示为 1.010。两者独立编号。看到其他版本号或没有出现更新确认页时，请停止操作。
 
 从完整版切换前，请先拍完当前胶卷。备份照片和设置，断开 USB，充满电池。另存已核验的原厂 1.216 固件。准备可靠的 SDHC 卡，建议 8-32 GB。格式化会清空照片。
 
-解压后打开 Start.html，先选解压出的 M9-1_000.UPD。通过后只复制这一份固件到卡根目录，与 DCIM 并列。保持原名，再选卡上的文件复核。核对独立来源的公钥指纹。无法验证时请停止。
+解压后打开 Start.html，先选解压出的 M9-1_010.UPD。通过后只复制这一份固件到卡根目录，与 DCIM 并列。保持原名，再选卡上的文件复核。核对独立来源的公钥指纹。无法验证时请停止。
 
-开机前请阅读[安装与使用手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-Lite-V1.000-Installation-and-Use-zh-CN.pdf)。更新中断后，机身可能无法再次读取固件。准备原厂固件也不能保证可以恢复。
+开机前请阅读[安装与使用手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-Lite-V1.01-Installation-and-Use-zh-CN.pdf)。更新中断后，机身可能无法再次读取固件。准备原厂固件也不能保证可以恢复。
 
 ## SHA-256
 
 | File | SHA-256 |
 | --- | --- |
-| [Darkroom-9-Lite-V1.000-Firmware.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-Firmware.zip) | `80becb1622f7324753ce4264f2e18f1a8f67d83ca615259dc2a48a6cc1e6eca5` |
-| [Darkroom-9-Lite-V1.000-Manuals.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-Manuals.zip) | `75c78a2fb464b29de5876903ef24982bd3fa61636ddd9b49afb9bd97806ea5b4` |
+| [Darkroom-9-Lite-V1.01-Firmware.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.01/Darkroom-9-Lite-V1.01-Firmware.zip) | `f2babc09bde091940bd13c3f25803c732261d90a13fe939826cf0d287749b93b` |
+| [Darkroom-9-Lite-V1.01-Manuals.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.01/Darkroom-9-Lite-V1.01-Manuals.zip) | `35afc0023c49e5f63f82819de409d2452c18df225fe1f66002cdf256beafeee4` |
 
-**M9-1_000.UPD · 9,530,244 B · SHA-256**
+**M9-1_010.UPD · 9,530,244 B · SHA-256**
 
-`de1e47ae0750e67693057a4f614ba614389fc8fe12b10c37708c8353bb308e32`
+`2781c02fb28039270ad388a1e025149c1e281d962524c83d8aad6cc733078ee2`
 
 **Public key fingerprint · Ed25519 · SHA-256**
 
-`7f06dc345f6ac320f53f2bb024dab853333c6c900382e54bf5a64b57c8a32160`
+`fab1eaba1aa2e9af4c5570c056071a8d32e750122736c4c30c8e5f76e25bd5c5`
 
 [Pro Max v1.3 · ROIKIMI (LiJianle)](../Legal/CREDITS.md) · [English verification note](VERIFICATION.md) · [校验与测试说明](VERIFICATION.zh-CN.md) · [WB and grain](WB-6.csv) · [11 languages](../Manuals/README.md)
 
