@@ -1,5 +1,5 @@
-5fd44ed6e2c6e862b8831701572605fd1f825d60a6dc6ae0afd51e2e2b1c2bad  Darkroom-9-Lite-V1.000-Firmware.zip
-0e97d142178306058810fafb38a1e04f4e81dd8aab0ae3601bab549883d14a33  Darkroom-9-Lite-V1.000-Manuals.zip
+80becb1622f7324753ce4264f2e18f1a8f67d83ca615259dc2a48a6cc1e6eca5  Darkroom-9-Lite-V1.000-Firmware.zip
+75c78a2fb464b29de5876903ef24982bd3fa61636ddd9b49afb9bd97806ea5b4  Darkroom-9-Lite-V1.000-Manuals.zip
 # Save the two ZIP archives and this file in one folder.
 # sha256sum -c Darkroom-9-Lite-V1.000-SHA256SUMS.txt
 # shasum -a 256 -c Darkroom-9-Lite-V1.000-SHA256SUMS.txt

@@ -2,15 +2,21 @@
 
 **[All 22 PDFs](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-Manuals.zip)** · [Firmware](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-Firmware.zip) · [Checksums](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-SHA256SUMS.txt) · [Release](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.000)
 
-**Original colour Leica M9 only.** We tested menus, image processing, virtual SD storage and updates in the simulator. No physical M9 was flashed. Power, shutter operation, card speed and failure recovery still require hardware tests.
+Darkroom 9Lite is a streamlined edition of Darkroom 9 v3.31. It keeps the M9’s familiar controls and makes everyday shooting easier.
+
+V1.000 was tested on an original colour Leica M9. Additional simulator checks covered menus, image processing, virtual SD card access and firmware updates.
 
 Each language has two A4 guides. Use the 19-page installation guide for file verification on page 5, the update on page 6, SET and INFO on pages 9–11, Lens EXIF on page 15 and restoration on page 18. Use the 17-page comparison for the differences between Leica 1.216, Lite V1.000 and Darkroom 9 v3.31. Pages 6–11 show all six looks on the same image.
 
 ## 11 种语言 · 22 本手册
 
+Darkroom 9Lite 在 Darkroom 9 v3.31 的基础上精简而来。它延续了徕卡 M9 熟悉的操作方式，把改进集中在日常拍摄上。
+
+V1.000 已在初代彩色 Leica M9 上实机测试。我们还在模拟器中检查了菜单、图像处理、虚拟 SD 卡读写和固件更新流程。
+
 每种语言各有两本 A4 手册。《安装与使用手册》共 19 页，第 5 页核验文件，第 6 页演示更新，第 9–11 页介绍 SET 和 INFO，第 15 页介绍镜头 EXIF，第 18 页说明回退原厂的步骤。《功能对照手册》共 17 页，对比原厂 1.216、Lite V1.000 和 Darkroom 9 v3.31，第 6–11 页为六款风格的同场景对照。
 
-仅适用于初代彩色 Leica M9。尚未经过实机验证，更新可能造成数据丢失或机身无法启动。勿用于 M9 Monochrom、M-E 或其他机型。校验通过只能证明文件一致。
+仅适用于初代彩色 Leica M9。更新可能造成数据丢失或机身无法启动。勿用于 M9 Monochrom、M-E 或其他机型。校验通过只能证明文件一致。
 
 | Language | GitHub | Project site | Installation and use · PDF | Feature comparison · PDF |
 | --- | --- | --- | --- | --- |
@@ -32,4 +38,4 @@ Download both ZIPs and the checksum file to one folder. Verify both archives bef
 
 将两个 ZIP 和校验清单下载到同一目录。校验通过后再解压。机身只需要固件包里的 UPD。 手册压缩包内另附 22 本 PDF 的校验清单，核对时请保留语言目录。
 
-[Firmware notes](../Firmware/README.md) · [Photo credits](../Legal/CREDITS.md) · [Terms](../LICENSE)
+[Firmware notes](../Firmware/README.md) · [Credits · Pro Max v1.3 · ROIKIMI (LiJianle)](../Legal/CREDITS.md) · [Terms](../LICENSE)

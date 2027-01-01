@@ -2,7 +2,13 @@
 
 **Darkroom 9Lite V1.000 by Y.Zhang** · [Terms of use](../LICENSE)
 
-Thanks to ROIKIMI (LiJianle) for Pro Max v1.3, the foundation of Darkroom 9.
+Darkroom 9Lite is a streamlined edition of Darkroom 9 v3.31. It keeps the M9’s familiar controls and makes everyday shooting easier.
+
+Darkroom 9Lite 在 Darkroom 9 v3.31 的基础上精简而来。它延续了徕卡 M9 熟悉的操作方式，把改进集中在日常拍摄上。
+
+Thanks to ROIKIMI (LiJianle) for **Pro Max v1.3**, the foundation of Darkroom 9.
+
+感谢 ROIKIMI（LiJianle）开发的 **Pro Max v1.3**，为 Darkroom 9 奠定了基础。
 
 Parts of the build tools, simulator and camera modifications are © 2026 ROIKIMI and retain their [MIT license](Third-Party-Licenses/LICENSE-M9.txt). This applies to the original files and the corresponding parts of mixed files. The reference revision is 4c8c9981db8438f02c850ddb28286f6564b707b6.
 

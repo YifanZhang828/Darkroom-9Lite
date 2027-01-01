@@ -3,15 +3,13 @@
 [English](README.md) · **简体中文** · [繁體中文](Languages/README.zh-TW.md) · [日本語](Languages/README.ja.md) · [Deutsch](Languages/README.de.md) · [Français](Languages/README.fr.md) · [Italiano](Languages/README.it.md) · [Español](Languages/README.es.md) · [Русский](Languages/README.ru.md) · [한국어](Languages/README.ko.md) · [Português (Brasil)](Languages/README.pt-BR.md)
 
 **为初代彩色徕卡 M9 设计的轻量固件**  
-Y.Zhang · Leica M9 · 六款胶片，四种白平衡
+Y.Zhang · **已在徕卡 M9 上实机测试**
+
+Darkroom 9Lite 在 Darkroom 9 v3.31 的基础上精简而来。它延续了徕卡 M9 熟悉的操作方式，把改进集中在日常拍摄上。
 
 保留原厂灰阶菜单和红色选框。用 SET 快调拍摄参数，按 INFO 查看余量与镜头。想要胶片直出时，六款风格随时可换。
 
 **[项目网站](https://yifanzhang828.github.io/Darkroom-9Lite/zh-CN.html)** · [安装与使用手册 · PDF](Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-Lite-V1.000-Installation-and-Use-zh-CN.pdf) · [功能对照手册 · PDF](Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-Lite-V1.000-Feature-Comparison-zh-CN.pdf) · [全套手册 · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-Manuals.zip)
-
-> [!WARNING]
-> **仅经模拟器验证**  
-> 仅适用于初代彩色 Leica M9。尚未经过实机验证，更新可能造成数据丢失或机身无法启动。勿用于 M9 Monochrom、M-E 或其他机型。校验通过只能证明文件一致。
 
 **[↓ 下载固件 · V1.000](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-Firmware.zip)** · [发布说明](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.000) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-SHA256SUMS.txt) · [离线校验](Firmware/VERIFICATION.zh-CN.md)
 
@@ -137,6 +135,8 @@ SET → 更多 → 镜头 EXIF。开启写入，选择品牌、焦距、最大�
 
 ## 安装与回退
 
+仅适用于初代彩色 Leica M9。更新可能造成数据丢失或机身无法启动。勿用于 M9 Monochrom、M-E 或其他机型。校验通过只能证明文件一致。
+
 **版本与机型**  
 原厂版本号为 1.216，Lite 的更新提示为 1.000。两者独立编号。看到其他版本号或没有出现更新确认页时，请停止操作。
 
@@ -206,7 +206,7 @@ SHA-256 · `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4`
 
 ## 验证范围
 
-在模拟器中验证了菜单、图像处理、虚拟 SD 卡读写及更新流程。未在实体 M9 上刷写，电源、快门、真实写卡速度和故障恢复仍需实测。
+V1.000 已在初代彩色 Leica M9 上实机测试。我们还在模拟器中检查了菜单、图像处理、虚拟 SD 卡读写和固件更新流程。
 
 网站和手册采用模拟器画面。样张展示同一输入经过不同处理后的差异。实机传感器和真实胶片的成像还需要实拍对比。
 
@@ -218,8 +218,12 @@ SHA-256 · `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4`
 
 [报告问题](https://github.com/YifanZhang828/Darkroom-9Lite/issues)
 
+## 致谢
+
+感谢 ROIKIMI（LiJianle）开发的 Pro Max v1.3，为 Darkroom 9 奠定了基础。
+
 ## 使用条款
 
 Y.Zhang 制作的独立第三方固件，与 Leica 无隶属关系。仅供个人免费、非商业使用。
 
-[使用条款](LICENSE) · [配图与来源](Legal/CREDITS.md) · Pro Max v1.3 · ROIKIMI (LiJianle)
+[使用条款](LICENSE) · [致谢](Legal/CREDITS.md)

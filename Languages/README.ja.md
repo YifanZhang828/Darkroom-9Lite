@@ -3,15 +3,13 @@
 [English](../README.md) · [简体中文](../README.zh-CN.md) · [繁體中文](../Languages/README.zh-TW.md) · **日本語** · [Deutsch](../Languages/README.de.md) · [Français](../Languages/README.fr.md) · [Italiano](../Languages/README.it.md) · [Español](../Languages/README.es.md) · [Русский](../Languages/README.ru.md) · [한국어](../Languages/README.ko.md) · [Português (Brasil)](../Languages/README.pt-BR.md)
 
 **初代カラー版ライカ M9 のための軽量ファームウェア**  
-Y.Zhang · Leica M9 · 6 種類のフィルムと 4 つの WB
+Y.Zhang · **Leica M9 の実機でテスト済み**
+
+Darkroom 9Lite は Darkroom 9 v3.31 をベースに機能を絞り込んだ軽量版です。使い慣れた M9 の操作感を保ちながら、日々の撮影をより快適にします。
 
 グレーのメニューと赤い選択枠はそのままに、SET で撮影設定を変更し、INFO でレンズとカード残量を確認できます。JPEG では 6 種類のフィルム調を自由に切り替えられます。
 
 **[プロジェクトサイト](https://yifanzhang828.github.io/Darkroom-9Lite/ja.html)** · [インストールと使い方 · PDF](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-Lite-V1.000-Installation-and-Use-ja.pdf) · [機能比較ガイド · PDF](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-Lite-V1.000-Feature-Comparison-ja.pdf) · [全言語のマニュアル · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-Manuals.zip)
-
-> [!WARNING]
-> **シミュレーターのみ**  
-> 初代カラー版の Leica M9 専用です。実機では未検証です。更新でデータが消失したり、起動できなくなったりするおそれがあります。M9 Monochrom や M-E など他の機種には使えません。検証の対象はファイルの一致のみです。
 
 **[↓ ダウンロード · V1.000](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-Firmware.zip)** · [リリースノート](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.000) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-SHA256SUMS.txt) · [オフライン検証](../Firmware/VERIFICATION.md)
 
@@ -137,6 +135,8 @@ SET → その他 → レンズEXIF。記録を有効にし、メーカー、焦
 
 ## 更新と復元
 
+初代カラー版の Leica M9 専用です。更新でデータが消失したり、起動できなくなったりするおそれがあります。M9 Monochrom や M-E など他の機種には使えません。検証の対象はファイルの一致のみです。
+
 **バージョンと対象機種**  
 純正は 1.216 です。Lite は独自の番号を使い、更新画面には 1.000 と表示されます。別の番号が出た場合や確認画面が出ない場合は中止してください。
 
@@ -206,7 +206,7 @@ SHA-256 · `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4`
 
 ## 検証範囲
 
-メニュー、画像処理、仮想 SD カードと更新手順をシミュレーターで検証しました。実機への書き込みは行っていません。電源、シャッター、実際の記録速度、障害からの復旧は実機での検証が必要です。
+V1.000 は初代カラー版の Leica M9 の実機でテストしました。メニュー、画像処理、仮想 SD カードの読み書き、更新手順はシミュレーターでも確認しています。
 
 サイトとガイドにはシミュレーター画面を掲載しています。作例は同じ入力に対する処理の違いを示します。実機のセンサーやフィルムの応答は実写での確認が必要です。
 
@@ -218,8 +218,12 @@ SHA-256 · `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4`
 
 [問題を報告](https://github.com/YifanZhang828/Darkroom-9Lite/issues)
 
+## 謝辞
+
+Darkroom 9 の基礎となった Pro Max v1.3 の開発者 ROIKIMI（LiJianle）氏に感謝します。
+
 ## 利用条件
 
 Y.Zhang が個人で開発した非公式ファームウェアです。Leica とは関係ありません。個人の非営利利用に限り無料です。
 
-[利用条件](../LICENSE) · [画像の出典](../Legal/CREDITS.md) · Pro Max v1.3 · ROIKIMI (LiJianle)
+[利用条件](../LICENSE) · [謝辞](../Legal/CREDITS.md)

@@ -2,12 +2,13 @@
 
 **[Firmware ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-Firmware.zip)** · [Manuals ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-Manuals.zip) · [Checksums](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-SHA256SUMS.txt) · [Release](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.000)
 
-> [!WARNING]
-> **Tested in simulation only.** For the original colour Leica M9 only. No physical camera has been tested. Installation can cause data loss or leave the camera unable to start. Do not use on a Monochrom, M-E or any other model. Verification establishes file integrity only.
->
-> 仅适用于初代彩色 Leica M9。尚未经过实机验证，更新可能造成数据丢失或机身无法启动。勿用于 M9 Monochrom、M-E 或其他机型。校验通过只能证明文件一致。
+Darkroom 9Lite is a streamlined edition of Darkroom 9 v3.31. It keeps the M9’s familiar controls and makes everyday shooting easier. **Tested on a Leica M9**
+
+Darkroom 9Lite 在 Darkroom 9 v3.31 的基础上精简而来。它延续了徕卡 M9 熟悉的操作方式，把改进集中在日常拍摄上。 **已在徕卡 M9 上实机测试**
 
 ## Before updating
+
+For the original colour Leica M9 only. Installation can cause data loss or leave the camera unable to start. Do not use on a Monochrom, M-E or any other model. Verification establishes file integrity only.
 
 This is the first independent Lite release. It has its own version number. Keep the full edition’s files and the Lite files on separate cards. Factory firmware is 1.216. Lite uses its own numbering and the updater shows 1.000. Stop if another number appears or the confirmation screen is missing.
 
@@ -18,6 +19,8 @@ Extract the package. In Start.html select the extracted M9-1_000.UPD. After it p
 Read [Installation and use](../Manuals/English/Darkroom-9-Lite-V1.000-Installation-and-Use-en.pdf) before switching the camera on. After an interrupted update the camera may no longer read firmware. A copy of the factory file cannot guarantee recovery.
 
 ## 核对文件
+
+仅适用于初代彩色 Leica M9。更新可能造成数据丢失或机身无法启动。勿用于 M9 Monochrom、M-E 或其他机型。校验通过只能证明文件一致。
 
 这是 Lite 首个独立版本，采用单独的版本号。完整版与 Lite 的升级文件请分卡存放。 原厂版本号为 1.216，Lite 的更新提示为 1.000。两者独立编号。看到其他版本号或没有出现更新确认页时，请停止操作。
 
@@ -31,8 +34,8 @@ Read [Installation and use](../Manuals/English/Darkroom-9-Lite-V1.000-Installati
 
 | File | SHA-256 |
 | --- | --- |
-| [Darkroom-9-Lite-V1.000-Firmware.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-Firmware.zip) | `5fd44ed6e2c6e862b8831701572605fd1f825d60a6dc6ae0afd51e2e2b1c2bad` |
-| [Darkroom-9-Lite-V1.000-Manuals.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-Manuals.zip) | `0e97d142178306058810fafb38a1e04f4e81dd8aab0ae3601bab549883d14a33` |
+| [Darkroom-9-Lite-V1.000-Firmware.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-Firmware.zip) | `80becb1622f7324753ce4264f2e18f1a8f67d83ca615259dc2a48a6cc1e6eca5` |
+| [Darkroom-9-Lite-V1.000-Manuals.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-Manuals.zip) | `75c78a2fb464b29de5876903ef24982bd3fa61636ddd9b49afb9bd97806ea5b4` |
 
 **M9-1_000.UPD · 9,530,244 B · SHA-256**
 
@@ -42,7 +45,7 @@ Read [Installation and use](../Manuals/English/Darkroom-9-Lite-V1.000-Installati
 
 `7f06dc345f6ac320f53f2bb024dab853333c6c900382e54bf5a64b57c8a32160`
 
-[English verification note](VERIFICATION.md) · [校验与测试说明](VERIFICATION.zh-CN.md) · [WB and grain](WB-6.csv) · [11 languages](../Manuals/README.md)
+[Pro Max v1.3 · ROIKIMI (LiJianle)](../Legal/CREDITS.md) · [English verification note](VERIFICATION.md) · [校验与测试说明](VERIFICATION.zh-CN.md) · [WB and grain](WB-6.csv) · [11 languages](../Manuals/README.md)
 
 ## Tools inside the ZIP
 

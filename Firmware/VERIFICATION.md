@@ -1,6 +1,6 @@
 # Darkroom 9Lite V1.000 · Verification and test coverage
 
-Original colour Leica M9 only. Tested in simulation. No physical camera update was performed. File integrity alone cannot establish a safe installation.
+V1.000 was tested on an original colour Leica M9. It is intended only for this model. File integrity alone cannot establish a safe installation.
 
 Extract the ZIP and compare the SHA-256 and key fingerprint with the release notes. Check the fingerprint against a separately trusted record. Start.html verifies size, SHA-256 and the Ed25519 signature locally. Select the extracted file first. After a pass, copy only M9-1_000.UPD to the card root, then select the copy on the card. Check the path yourself. The browser cannot identify the storage device.
 
@@ -29,4 +29,4 @@ c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4
 
 https://leica-camera.com/sites/default/files/m9-1_216.upd
 
-Simulator checks covered controls and menus in 11 languages, six film looks, four WB modes, two-axis shift, JPG and DNG lens fields, both compressed DNG paths, updates and storage on virtual cards. Menu captures come from the simulator. Pixel mapping tests opened and cancelled the dialog without writing a pixel map. Physical power, shutter operation, SD timing, recovery and display in Photoshop and Camera Raw remain unverified.
+Simulator checks covered controls and menus in 11 languages, six film looks, four WB modes, two-axis shift, JPG and DNG lens fields, both compressed DNG paths, updates and storage on virtual cards. Menu captures come from the simulator. Pixel mapping tests opened and cancelled the dialog without writing a pixel map. These checks do not establish SD card performance or recovery after a power failure. Display in Photoshop and Camera Raw has not been verified.

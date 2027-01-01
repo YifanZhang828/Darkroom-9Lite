@@ -42,6 +42,8 @@ summary svg{width:17px;height:17px;flex:none}
 .btn:hover{background:#ede9e2;color:inherit}
 .primary{background:var(--ink);color:#fff}
 .primary:hover{background:var(--red);color:#fff;border-color:var(--red)}
+.hero .tested{margin-top:12px;font-size:.94rem;font-weight:600;color:var(--ink)}
+.block .context{max-width:74ch;margin:0 0 24px;line-height:1.62}
 .hero .quicklinks{margin-top:14px;color:var(--dim);font-size:.87rem}
 .hero img,.film img{border-radius:3px;background:#171717;aspect-ratio:3/2;object-fit:cover}
 figcaption{margin-top:10px;color:var(--dim);font-size:.83rem;line-height:1.5}

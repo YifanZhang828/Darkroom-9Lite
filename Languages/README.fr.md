@@ -3,15 +3,13 @@
 [English](../README.md) · [简体中文](../README.zh-CN.md) · [繁體中文](../Languages/README.zh-TW.md) · [日本語](../Languages/README.ja.md) · [Deutsch](../Languages/README.de.md) · **Français** · [Italiano](../Languages/README.it.md) · [Español](../Languages/README.es.md) · [Русский](../Languages/README.ru.md) · [한국어](../Languages/README.ko.md) · [Português (Brasil)](../Languages/README.pt-BR.md)
 
 **Un micrologiciel léger pour le Leica M9 couleur d’origine**  
-Y.Zhang · Leica M9 · Six films et quatre modes de balance
+Y.Zhang · **Testé sur un Leica M9**
+
+Darkroom 9Lite est une version allégée de Darkroom 9 v3.31. Elle facilite la prise de vue au quotidien tout en conservant les commandes familières du M9.
 
 Retrouvez les menus gris et le cadre rouge du M9. Réglez la prise de vue avec SET, vérifiez l’objectif et l’espace libre avec INFO. Six rendus de film sont disponibles pour vos JPEG.
 
 **[Site du projet](https://yifanzhang828.github.io/Darkroom-9Lite/fr.html)** · [Installation et utilisation · PDF](../Manuals/Fran%C3%A7ais/Darkroom-9-Lite-V1.000-Installation-and-Use-fr.pdf) · [Comparatif des fonctions · PDF](../Manuals/Fran%C3%A7ais/Darkroom-9-Lite-V1.000-Feature-Comparison-fr.pdf) · [Tous les guides · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-Manuals.zip)
-
-> [!WARNING]
-> **Simulateur uniquement**  
-> Pour le Leica M9 couleur d’origine uniquement. Aucun essai sur appareil réel. Risque de perte de données ou de blocage au démarrage. Ne jamais installer sur Monochrom, M-E ou un autre modèle. La vérification ne couvre que l’intégrité du fichier.
 
 **[↓ Télécharger le micrologiciel · V1.000](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-Firmware.zip)** · [Notes de version](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.000) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.000/Darkroom-9-Lite-V1.000-SHA256SUMS.txt) · [Vérification hors ligne](../Firmware/VERIFICATION.md)
 
@@ -137,6 +135,8 @@ Choisissez Lite pour retrouver vos habitudes, travailler en DNG et donner un ren
 
 ## Installation et retour
 
+Pour le Leica M9 couleur d’origine uniquement. Risque de perte de données ou de blocage au démarrage. Ne jamais installer sur Monochrom, M-E ou un autre modèle. La vérification ne couvre que l’intégrité du fichier.
+
 **Version et boîtier**  
 La version d’origine porte le numéro 1.216. Lite a sa propre numérotation et affiche 1.000 à la mise à jour. Arrêtez si un autre numéro apparaît ou si l’écran de confirmation manque.
 
@@ -206,7 +206,7 @@ SHA-256 · `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4`
 
 ## Vérifications
 
-Les menus, le traitement, la carte SD virtuelle et la mise à jour ont été vérifiés en simulation. Aucun M9 réel n’a été mis à jour. Alimentation, obturateur, vitesse d’écriture et récupération restent à tester sur boîtier.
+La version V1.000 a été testée sur un Leica M9 couleur d’origine. Le simulateur a aussi servi à vérifier les menus, le traitement des images, la carte SD virtuelle et les mises à jour.
 
 Le site et le guide reproduisent les écrans du simulateur. Les exemples comparent les traitements d’une même image. La réponse du capteur et des films reste à vérifier sur le terrain.
 
@@ -218,8 +218,12 @@ Indiquez la version du boîtier, la carte SD, le format de fichier et les étape
 
 [Signaler un problème](https://github.com/YifanZhang828/Darkroom-9Lite/issues)
 
+## Remerciements
+
+Merci à ROIKIMI (LiJianle) pour Pro Max v1.3, qui a servi de base à Darkroom 9.
+
 ## Conditions d’utilisation
 
 Micrologiciel indépendant de Y.Zhang, sans affiliation à Leica. Gratuit pour un usage personnel non commercial.
 
-[Conditions d’utilisation](../LICENSE) · [Crédits photo](../Legal/CREDITS.md) · Pro Max v1.3 · ROIKIMI (LiJianle)
+[Conditions d’utilisation](../LICENSE) · [Remerciements](../Legal/CREDITS.md)
