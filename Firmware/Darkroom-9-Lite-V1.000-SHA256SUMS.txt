@@ -1,0 +1,10 @@
+5fd44ed6e2c6e862b8831701572605fd1f825d60a6dc6ae0afd51e2e2b1c2bad  Darkroom-9-Lite-V1.000-Firmware.zip
+0e97d142178306058810fafb38a1e04f4e81dd8aab0ae3601bab549883d14a33  Darkroom-9-Lite-V1.000-Manuals.zip
+# Save the two ZIP archives and this file in one folder.
+# sha256sum -c Darkroom-9-Lite-V1.000-SHA256SUMS.txt
+# shasum -a 256 -c Darkroom-9-Lite-V1.000-SHA256SUMS.txt
+# Inside the firmware ZIP
+# de1e47ae0750e67693057a4f614ba614389fc8fe12b10c37708c8353bb308e32  M9-1_000.UPD
+# 7f06dc345f6ac320f53f2bb024dab853333c6c900382e54bf5a64b57c8a32160  Ed25519 raw public key (32 bytes)
+# Separate Leica firmware
+# c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4  M9-1_216.UPD
