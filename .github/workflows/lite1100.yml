@@ -1,0 +1,35 @@
+name: Attach verified Lite V1.100 archives
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  attach:
+    if: github.repository == 'YifanZhang828/Darkroom-9Lite' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Verify and attach three files to the V1.100 draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          draft="repos/$GH_REPO/releases/507439213"
+          gh api "$draft" > draft.json
+          jq -e '.draft and .tag_name=="v1.100" and .target_commitish=="15a0e9c1ac1e32815438cd750e510bb98d38c5c1"' draft.json
+          fetch() {
+            local file=${1##*/}
+            curl -fsSL --retry 3 "https://raw.githubusercontent.com/$GH_REPO/15a0e9c1ac1e32815438cd750e510bb98d38c5c1/$1" -o "$file"
+            echo "$2  $file" | sha256sum --check -
+          }
+          fetch Firmware/Darkroom-9-Lite-V1.100-Firmware.zip 4bb8314b284bb19c889c06026015c3a9432b667fc5e8c97ff950dc77adf2835e
+          fetch Manuals/Darkroom-9-Lite-V1.100-Manuals.zip e8e6a43744eb12a80e195e67f5324c5161f2a79afc33932803dba8afe03472de
+          fetch Firmware/Darkroom-9-Lite-V1.100-SHA256SUMS.txt a5fd61b8bbeba8e59348c0c6f317d21b5e86e9b47b98b52c360b3c75a2bdc8fc
+          sha256sum --check Darkroom-9-Lite-V1.100-SHA256SUMS.txt
+          for file in Darkroom-9-Lite-V1.100-{Firmware.zip,Manuals.zip,SHA256SUMS.txt}; do
+            if ! jq -e --arg f "$file" '.assets|any(.name==$f)' draft.json >/dev/null; then
+              gh release upload v1.100 "$file"
+            fi
+          done
