@@ -2,6 +2,20 @@
 
 Y.Zhang
 
+## [V1.11](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.110) · Date imprint
+
+A narrower glow leaves more detail between the digits. The fix also removes the orange band that could appear behind long dates. The existing date formats and controls are unchanged.
+
+**Tested on a Leica M9**
+
+M9-1_110.UPD
+
+V1.11 · 日期后背
+
+收窄数字周围的光晕，保留笔画间的背景细节，修复长日期背后可能出现的橙色横条。 原有日期格式和操作方式不变。
+
+**徕卡 M9 实机测试通过**
+
 ## V1.100 · Version correction / 版本号修正
 
 M9-1_100.UPD · 1.100 · Darkroom 9Lite V1.100
