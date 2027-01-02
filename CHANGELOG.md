@@ -2,6 +2,12 @@
 
 Y.Zhang
 
+## [V1.10 · Recommended download](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.100)
+
+The recommended release returns to build 1.100 for its original date imprint. This is the same signed file previously distributed as V1.1. V1.11 remains available in the release history.
+
+默认下载恢复为 V1.10（机内显示 1.100），保留原版日期印字效果。沿用原 V1.1 的版本号修正版，固件文件未改动。
+
 ## [V1.11](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.110) · Date imprint
 
 A narrower glow leaves more detail between the digits. The fix also removes the orange band that could appear behind long dates. The existing date formats and controls are unchanged.
