@@ -3,15 +3,15 @@
 [English](README.md) · **简体中文** · [繁體中文](Languages/README.zh-TW.md) · [日本語](Languages/README.ja.md) · [Deutsch](Languages/README.de.md) · [Français](Languages/README.fr.md) · [Italiano](Languages/README.it.md) · [Español](Languages/README.es.md) · [Русский](Languages/README.ru.md) · [한국어](Languages/README.ko.md) · [Português (Brasil)](Languages/README.pt-BR.md)
 
 **适用于徕卡 M9、M9-P 和 M-E (Typ 220) 的轻量固件**  
-Y.Zhang · **V1.1 已通过徕卡 M9 实机测试**
+Y.Zhang · **M9 实测版为 V1.04，V1.100 为版本号修正版**
 
 Darkroom 9Lite 在 Darkroom 9 v3.31 的基础上精简而来。它延续了徕卡 M9 熟悉的操作方式，把改进集中在日常拍摄上。
 
 保留原厂灰阶菜单和红色选框。用 SET 快调拍摄参数，按 INFO 查看余量与镜头。想要胶片直出时，六款风格随时可换。
 
-**[项目网站](https://yifanzhang828.github.io/Darkroom-9Lite/zh-CN.html)** · [安装与使用手册 · PDF](Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-Lite-V1.1-Installation-and-Use-zh-CN.pdf) · [功能对照手册 · PDF](Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-Lite-V1.1-Feature-Comparison-zh-CN.pdf) · [全套手册 · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Manuals.zip)
+**[项目网站](https://yifanzhang828.github.io/Darkroom-9Lite/zh-CN.html)** · [安装与使用手册 · PDF](Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-Lite-V1.1-Installation-and-Use-zh-CN.pdf) · [功能对照手册 · PDF](Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-Lite-V1.1-Feature-Comparison-zh-CN.pdf) · [全套手册 · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Manuals.zip)
 
-**[↓ 下载固件 · V1.1](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Firmware.zip)** · [发布说明](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.1) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-SHA256SUMS.txt) · [离线校验](Firmware/VERIFICATION.zh-CN.md)
+**[↓ 下载固件 · V1.1](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Firmware.zip)** · [发布说明](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.100) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-SHA256SUMS.txt) · [离线校验](Firmware/VERIFICATION.zh-CN.md)
 
 <p><img src="docs/menu/zh-CN/set.png" alt="快速上手" width="256"> <img src="docs/menu/zh-CN/info.png" alt="Kodak Gold 200" width="256"> <img src="docs/menu/zh-CN/home.png" alt="主菜单" width="256"></p>
 
@@ -25,13 +25,13 @@ C 和 M9D 暂停胶片、颗粒、白平衡偏移、DR 优化、裁切、日期�
 
 在 MENU 的「拍摄方式」中选择单拍、2 秒、12 秒或连拍，三档共用。S 档先进入「拍摄设置」。冷启动默认单拍，长按最多请求 8 张。等写卡灯熄灭再切档。
 
-**V1.1 沿用实测固件。升级提示为 1.040，机内和 EXIF 显示 V1.04。已安装 V1.04 T3 的用户无需重刷。**
+**V1.1 的升级提示为 1.100，机内及 EXIF 显示 V1.100。此前的 V1.04 已通过 M9 实机测试。本次仅修正版本标识并重新签名，修正版已做模拟验证，尚未单独实机复测。**
 
 ### 放大回看时保留胶片效果
 
 写卡灯还亮着时，放大或平移照片仍会显示这张照片的胶片效果。六款胶片都适用，支持 JPG 和 DNG + JPG。预览可能暂时偏软。要检查细节，请等灯熄灭，切到另一张再切回来。单拍 DNG 或关闭胶片模拟时，回放方式不变。
 
-V1.1 已通过徕卡 M9 实机测试。M9-P 和 M-E (Typ 220) 与 M9 共用徕卡 1.216 固件，本版尚无这两款机身的单独实测记录。
+M9 实测版为 V1.04，V1.100 为版本号修正版. M9-P 和 M-E (Typ 220) 与 M9 共用徕卡 1.216 固件，本版尚无这两款机身的单独实测记录。
 
 ## 快速上手
 
@@ -152,7 +152,7 @@ SET → 更多 → 镜头 EXIF。开启写入，选择品牌、焦距、最大�
 适用机型为 Leica M9、M9-P 和 M-E (Typ 220)。请勿用于 M-E (Typ 240)、M Monochrom 或其他机型。刷写可能导致数据丢失或无法开机。校验只能确认文件完整。
 
 **版本与机型**  
-原厂版本号为 1.216，Lite 的更新提示为 1.040。两者独立编号。看到其他版本号或没有出现更新确认页时，请停止操作。
+原厂版本号为 1.216，Lite 的更新提示为 1.100。两者独立编号。看到其他版本号或没有出现更新确认页时，请停止操作。
 
 从完整版切换前，请先拍完当前胶卷。备份照片和设置，断开 USB，充满电池。另存已核验的原厂 1.216 固件。准备可靠的 SDHC 卡，建议 8-32 GB。格式化会清空照片。
 
@@ -160,28 +160,28 @@ SET → 更多 → 镜头 EXIF。开启写入，选择品牌、焦距、最大�
 
 将两个 ZIP 和校验清单下载到同一目录。校验通过后再解压。机身只需要固件包里的 UPD。
 
-[Darkroom-9-Lite-V1.1-Firmware.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Firmware.zip) · [Darkroom-9-Lite-V1.1-Manuals.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Manuals.zip) · [Darkroom-9-Lite-V1.1-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-SHA256SUMS.txt)
+[Darkroom-9-Lite-V1.100-Firmware.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Firmware.zip) · [Darkroom-9-Lite-V1.100-Manuals.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Manuals.zip) · [Darkroom-9-Lite-V1.100-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-SHA256SUMS.txt)
 
 ```text
-sha256sum -c Darkroom-9-Lite-V1.1-SHA256SUMS.txt
-shasum -a 256 -c Darkroom-9-Lite-V1.1-SHA256SUMS.txt
+sha256sum -c Darkroom-9-Lite-V1.100-SHA256SUMS.txt
+shasum -a 256 -c Darkroom-9-Lite-V1.100-SHA256SUMS.txt
 ```
 
-**M9-1_040.UPD · 9,536,700 B · SHA-256**
+**M9-1_100.UPD · 9,536,700 B · SHA-256**
 
-`81eadf1488ea2e67e0f5c2577d701360b8b26ac42ca92bf7c7a15145d3a4e90c`
+`e8a4c89637282d6bf75b5a6f4c0048753d1d72feb7cb93cf43a0113ff79130bf`
 
 **公钥指纹 · Ed25519 · SHA-256**
 
-`a73c3905dc4df24b164256f3a97cff88c0ada099b6ff95642c2bf2ec26dc2110`
+`51699cad8f68d42a6d76aebdda76ff8e98e972a5cee4cd6c17f8db1aa941943c`
 
-解压后打开 Start.html，先选解压出的 M9-1_040.UPD。通过后只复制这一份固件到卡根目录，与 DCIM 并列。保持原名，再选卡上的文件复核。核对独立来源的公钥指纹。无法验证时请停止。
+解压后打开 Start.html，先选解压出的 M9-1_100.UPD。通过后只复制这一份固件到卡根目录，与 DCIM 并列。保持原名，再选卡上的文件复核。核对独立来源的公钥指纹。无法验证时请停止。
 
 保留文件原名。不要把 ZIP、文件夹或多份升级文件放到卡根目录。
 
 ### 机身更新
 
-安全弹出卡，关机装卡并盖好底盖，开机核对目标 1.040。提示异常时取消。确认无误后按右键选 Yes，再按 SET。更新中切勿断电、开底盖或取卡。明确提示成功后按提示关机，等红灯熄灭，取下卡和电池。等 10 秒，只装回电池再开机，在 MENU → 系统维护 → 固件 核对 Darkroom 9Lite V1.04。
+安全弹出卡，关机装卡并盖好底盖，开机核对目标 1.100。提示异常时取消。确认无误后按右键选 Yes，再按 SET。更新中切勿断电、开底盖或取卡。明确提示成功后按提示关机，等红灯熄灭，取下卡和电池。等 10 秒，只装回电池再开机，在 MENU → 系统维护 → 固件 核对 Darkroom 9Lite V1.100。
 
 ### 重启后检查
 
@@ -216,11 +216,11 @@ SHA-256 · `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4`
 | 한국어 | [README](Languages/README.ko.md) | [프로젝트 사이트](https://yifanzhang828.github.io/Darkroom-9Lite/ko.html) | [설치 및 사용 설명서](Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-Lite-V1.1-Installation-and-Use-ko.pdf) | [기능 비교 안내서](Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-Lite-V1.1-Feature-Comparison-ko.pdf) |
 | Português (Brasil) | [README](Languages/README.pt-BR.md) | [Site do projeto](https://yifanzhang828.github.io/Darkroom-9Lite/pt-BR.html) | [Instalação e uso](Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-Lite-V1.1-Installation-and-Use-pt-BR.pdf) | [Comparação de recursos](Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-Lite-V1.1-Feature-Comparison-pt-BR.pdf) |
 
-[22 PDF · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Manuals.zip) · [目录](Manuals/README.md) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-SHA256SUMS.txt)
+[22 PDF · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Manuals.zip) · [目录](Manuals/README.md) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-SHA256SUMS.txt)
 
 ## 验证范围
 
-V1.1 已通过徕卡 M9 实机测试。M9-P 和 M-E (Typ 220) 与 M9 共用徕卡 1.216 固件，本版尚无这两款机身的单独实测记录。
+M9 实测版为 V1.04，V1.100 为版本号修正版. M9-P 和 M-E (Typ 220) 与 M9 共用徕卡 1.216 固件，本版尚无这两款机身的单独实测记录。
 
 网站和手册采用模拟器画面。样张展示同一输入经过不同处理后的差异。实机传感器和真实胶片的成像还需要实拍对比。
 

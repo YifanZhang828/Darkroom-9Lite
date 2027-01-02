@@ -3,15 +3,15 @@
 [English](../README.md) · [简体中文](../README.zh-CN.md) · [繁體中文](../Languages/README.zh-TW.md) · **日本語** · [Deutsch](../Languages/README.de.md) · [Français](../Languages/README.fr.md) · [Italiano](../Languages/README.it.md) · [Español](../Languages/README.es.md) · [Русский](../Languages/README.ru.md) · [한국어](../Languages/README.ko.md) · [Português (Brasil)](../Languages/README.pt-BR.md)
 
 **ライカ M9、M9-P、M-E (Typ 220) 向け軽量ファームウェア**  
-Y.Zhang · **V1.1 はライカ M9 での実機テストに合格**
+Y.Zhang · **M9 実機確認は V1.04、V1.100 はシミュレーターで確認**
 
 Darkroom 9Lite は Darkroom 9 v3.31 をベースに機能を絞り込んだ軽量版です。使い慣れた M9 の操作感を保ちながら、日々の撮影をより快適にします。
 
 グレーのメニューと赤い選択枠はそのままに、SET で撮影設定を変更し、INFO でレンズとカード残量を確認できます。JPEG では 6 種類のフィルム調を自由に切り替えられます。
 
-**[プロジェクトサイト](https://yifanzhang828.github.io/Darkroom-9Lite/ja.html)** · [インストールと使い方 · PDF](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-Lite-V1.1-Installation-and-Use-ja.pdf) · [機能比較ガイド · PDF](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-Lite-V1.1-Feature-Comparison-ja.pdf) · [全言語のマニュアル · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Manuals.zip)
+**[プロジェクトサイト](https://yifanzhang828.github.io/Darkroom-9Lite/ja.html)** · [インストールと使い方 · PDF](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-Lite-V1.1-Installation-and-Use-ja.pdf) · [機能比較ガイド · PDF](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-Lite-V1.1-Feature-Comparison-ja.pdf) · [全言語のマニュアル · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Manuals.zip)
 
-**[↓ ダウンロード · V1.1](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Firmware.zip)** · [リリースノート](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.1) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-SHA256SUMS.txt) · [オフライン検証](../Firmware/VERIFICATION.md)
+**[↓ ダウンロード · V1.1](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Firmware.zip)** · [リリースノート](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.100) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-SHA256SUMS.txt) · [オフライン検証](../Firmware/VERIFICATION.md)
 
 <p><img src="../docs/menu/ja/set.png" alt="はじめに" width="256"> <img src="../docs/menu/ja/info.png" alt="Kodak Gold 200" width="256"> <img src="../docs/menu/ja/home.png" alt="メニュー" width="256"></p>
 
@@ -25,13 +25,13 @@ C と M9D ではフィルム、粒状感、WB シフト、DR 補正、クロッ�
 
 MENU のドライブ設定で単写、2 秒、12 秒、連写を選びます。S では撮影設定から開きます。全モード共通で、コールド起動時は単写、長押しは最大8枚です。書き込みが終わってから切り替えてください。
 
-**V1.1 は実機確認済みのファイルをそのまま使用します。更新画面は 1.040、本体と EXIF は V1.04 です。V1.04 T3 からの再更新は不要です。**
+**V1.1 の更新画面は 1.100、本体と EXIF は V1.100 です。M9 実機で確認した V1.04 のバージョン表記を修正し、再署名しました。修正版はシミュレーターでのみ確認しています。**
 
 ### 拡大再生でもフィルムの効果を維持
 
 カード書き込み中に拡大したり表示位置を移動したりしても、その写真のフィルム効果が保たれます。JPG と DNG + JPG の全 6 種に対応します。細部がぼやける場合は、ランプが消えてから別の写真を表示し、元の写真に戻ってください。DNG 単独撮影時と効果がオフの場合の再生は従来どおりです。
 
-V1.1 はライカ M9 の実機で動作を確認しました。M9-P と M-E (Typ 220) は M9 と同じ純正ファームウェア 1.216 を使用します。この 2 機種での V1.1 の実機テストは個別に確認されていません。
+M9 実機確認は V1.04、V1.100 はシミュレーターで確認. M9-P と M-E (Typ 220) は M9 と同じ純正ファームウェア 1.216 を使用します。この 2 機種での V1.1 の実機テストは個別に確認されていません。
 
 ## はじめに
 
@@ -152,7 +152,7 @@ SET → その他 → レンズEXIF。記録を有効にし、メーカー、焦
 対象は Leica M9、M9-P、M-E (Typ 220) です。M-E (Typ 240)、M Monochrom、その他の機種には使用しないでください。更新によりデータが消失したり、起動できなくなる恐れがあります。検証で確認できるのはファイルの整合性のみです。
 
 **バージョンと対象機種**  
-純正は 1.216 です。Lite は独自の番号を使い、更新画面には 1.040 と表示されます。別の番号が出た場合や確認画面が出ない場合は中止してください。
+純正は 1.216 です。Lite は独自の番号を使い、更新画面には 1.100 と表示されます。別の番号が出た場合や確認画面が出ない場合は中止してください。
 
 通常版で撮影中の仮想フィルムは最後まで撮り、写真と設定をバックアップしてください。USB を外して満充電にし、検証済みの純正 1.216 を別に保管します。信頼できる SDHC カード（推奨 8～32 GB）を用意します。初期化するとデータはすべて消えます。
 
@@ -160,28 +160,28 @@ SET → その他 → レンズEXIF。記録を有効にし、メーカー、焦
 
 2 つの ZIP とチェックサム一覧を同じフォルダーに保存します。両方の ZIP を検証してから展開します。カメラに必要なのはファームウェア ZIP 内の UPD だけです。
 
-[Darkroom-9-Lite-V1.1-Firmware.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Firmware.zip) · [Darkroom-9-Lite-V1.1-Manuals.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Manuals.zip) · [Darkroom-9-Lite-V1.1-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-SHA256SUMS.txt)
+[Darkroom-9-Lite-V1.100-Firmware.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Firmware.zip) · [Darkroom-9-Lite-V1.100-Manuals.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Manuals.zip) · [Darkroom-9-Lite-V1.100-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-SHA256SUMS.txt)
 
 ```text
-sha256sum -c Darkroom-9-Lite-V1.1-SHA256SUMS.txt
-shasum -a 256 -c Darkroom-9-Lite-V1.1-SHA256SUMS.txt
+sha256sum -c Darkroom-9-Lite-V1.100-SHA256SUMS.txt
+shasum -a 256 -c Darkroom-9-Lite-V1.100-SHA256SUMS.txt
 ```
 
-**M9-1_040.UPD · 9,536,700 B · SHA-256**
+**M9-1_100.UPD · 9,536,700 B · SHA-256**
 
-`81eadf1488ea2e67e0f5c2577d701360b8b26ac42ca92bf7c7a15145d3a4e90c`
+`e8a4c89637282d6bf75b5a6f4c0048753d1d72feb7cb93cf43a0113ff79130bf`
 
 **公開鍵の指紋 · Ed25519 · SHA-256**
 
-`a73c3905dc4df24b164256f3a97cff88c0ada099b6ff95642c2bf2ec26dc2110`
+`51699cad8f68d42a6d76aebdda76ff8e98e972a5cee4cd6c17f8db1aa941943c`
 
-展開後に Start.html を開き、M9-1_040.UPD を選びます。検証に成功したら、名前を変えずにこのファイルだけをカード直下の DCIM と同じ階層にコピーして再検証します。公開鍵の指紋は別経路で確認してください。検証できなければ中止します。
+展開後に Start.html を開き、M9-1_100.UPD を選びます。検証に成功したら、名前を変えずにこのファイルだけをカード直下の DCIM と同じ階層にコピーして再検証します。公開鍵の指紋は別経路で確認してください。検証できなければ中止します。
 
 元のファイル名を保持します。カードのルートには ZIP、展開したフォルダー、複数の更新ファイルを置かないでください。
 
 ### カメラの更新
 
-カードを安全に取り出し、電源を切ったカメラに入れて底蓋を閉じ、電源を入れます。1.040 を確認し、表示が異なる場合は中止します。右で Yes を選び SET で確定します。更新中に電源を切ったり、底蓋を開けたり、カードを抜いたりしないでください。成功表示の後に電源を切り、赤色ランプが消えたらカードと電池を抜きます。10 秒待ち、電池だけを戻して起動します。MENU → システム → バージョン で Darkroom 9Lite V1.04 を確認します。
+カードを安全に取り出し、電源を切ったカメラに入れて底蓋を閉じ、電源を入れます。1.100 を確認し、表示が異なる場合は中止します。右で Yes を選び SET で確定します。更新中に電源を切ったり、底蓋を開けたり、カードを抜いたりしないでください。成功表示の後に電源を切り、赤色ランプが消えたらカードと電池を抜きます。10 秒待ち、電池だけを戻して起動します。MENU → システム → バージョン で Darkroom 9Lite V1.100 を確認します。
 
 ### 再起動後の確認
 
@@ -216,11 +216,11 @@ SHA-256 · `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4`
 | 한국어 | [README](../Languages/README.ko.md) | [프로젝트 사이트](https://yifanzhang828.github.io/Darkroom-9Lite/ko.html) | [설치 및 사용 설명서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-Lite-V1.1-Installation-and-Use-ko.pdf) | [기능 비교 안내서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-Lite-V1.1-Feature-Comparison-ko.pdf) |
 | Português (Brasil) | [README](../Languages/README.pt-BR.md) | [Site do projeto](https://yifanzhang828.github.io/Darkroom-9Lite/pt-BR.html) | [Instalação e uso](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-Lite-V1.1-Installation-and-Use-pt-BR.pdf) | [Comparação de recursos](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-Lite-V1.1-Feature-Comparison-pt-BR.pdf) |
 
-[22 PDF · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Manuals.zip) · [目次](../Manuals/README.md) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-SHA256SUMS.txt)
+[22 PDF · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Manuals.zip) · [目次](../Manuals/README.md) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-SHA256SUMS.txt)
 
 ## 検証範囲
 
-V1.1 はライカ M9 の実機で動作を確認しました。M9-P と M-E (Typ 220) は M9 と同じ純正ファームウェア 1.216 を使用します。この 2 機種での V1.1 の実機テストは個別に確認されていません。
+M9 実機確認は V1.04、V1.100 はシミュレーターで確認. M9-P と M-E (Typ 220) は M9 と同じ純正ファームウェア 1.216 を使用します。この 2 機種での V1.1 の実機テストは個別に確認されていません。
 
 サイトとガイドにはシミュレーター画面を掲載しています。作例は同じ入力に対する処理の違いを示します。実機のセンサーやフィルムの応答は実写での確認が必要です。
 

@@ -8,7 +8,7 @@ C and M9D suspend film, grain, WB shift, DR optimisation, crop, date imprint and
 
 Choose Single, 2 s, 12 s or Continuous in MENU → Drive. In S, open Shooting first. All modes share this setting. Cold starts select Single. A hold requests up to eight frames. Wait for the card light to go out before switching.
 
-**V1.1 ships the tested build unchanged. The updater shows 1.040. Camera and EXIF show V1.04. If you already have V1.04 T3, skip the update.**
+**For V1.1, the updater shows 1.100. Camera and EXIF show V1.100. This build corrects version labels and renews the signature. V1.04 passed testing on an M9. The corrected file has been tested in simulation only.**
 
 ## V1.1 · 一只拨盘，三种拍摄模式
 
@@ -18,13 +18,13 @@ C 和 M9D 暂停胶片、颗粒、白平衡偏移、DR 优化、裁切、日期�
 
 在 MENU 的「拍摄方式」中选择单拍、2 秒、12 秒或连拍，三档共用。S 档先进入「拍摄设置」。冷启动默认单拍，长按最多请求 8 张。等写卡灯熄灭再切档。
 
-**V1.1 沿用实测固件。升级提示为 1.040，机内和 EXIF 显示 V1.04。已安装 V1.04 T3 的用户无需重刷。**
+**V1.1 的升级提示为 1.100，机内及 EXIF 显示 V1.100。此前的 V1.04 已通过 M9 实机测试。本次仅修正版本标识并重新签名，修正版已做模拟验证，尚未单独实机复测。**
 
-**[All 22 PDFs](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Manuals.zip)** · [Firmware](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Firmware.zip) · [Checksums](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-SHA256SUMS.txt) · [Release](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.1)
+**[All 22 PDFs](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Manuals.zip)** · [Firmware](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Firmware.zip) · [Checksums](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-SHA256SUMS.txt) · [Release](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.100)
 
 Darkroom 9Lite is a streamlined edition of Darkroom 9 v3.31. It keeps the M9’s familiar controls and makes everyday shooting easier.
 
-V1.1 passed testing on a Leica M9. The M9-P and M-E (Typ 220) use the same Leica 1.216 firmware. Separate V1.1 camera tests have yet to be reported for those two bodies.
+M9 hardware test on V1.04 · V1.100 verified in simulation. The M9-P and M-E (Typ 220) use the same Leica 1.216 firmware. Separate V1.1 camera tests have yet to be reported for those two bodies.
 
 Zooming or panning while the card light is on now keeps the look of that frame. This works with all six looks in JPG and DNG + JPG. The preview may appear soft. For fine detail, wait for the light to go out, switch to another image and return. DNG-only playback and photos taken with film simulation off work as before.
 
@@ -34,7 +34,7 @@ Each language has two A4 guides. Use the 19-page installation guide for file ver
 
 Darkroom 9Lite 在 Darkroom 9 v3.31 的基础上精简而来。它延续了徕卡 M9 熟悉的操作方式，把改进集中在日常拍摄上。
 
-V1.1 已通过徕卡 M9 实机测试。M9-P 和 M-E (Typ 220) 与 M9 共用徕卡 1.216 固件，本版尚无这两款机身的单独实测记录。
+M9 实测版为 V1.04，V1.100 为版本号修正版. M9-P 和 M-E (Typ 220) 与 M9 共用徕卡 1.216 固件，本版尚无这两款机身的单独实测记录。
 
 写卡灯还亮着时，放大或平移照片仍会显示这张照片的胶片效果。六款胶片都适用，支持 JPG 和 DNG + JPG。预览可能暂时偏软。要检查细节，请等灯熄灭，切到另一张再切回来。单拍 DNG 或关闭胶片模拟时，回放方式不变。
 

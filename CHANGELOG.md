@@ -2,6 +2,10 @@
 
 Y.Zhang
 
+## V1.100 · Version correction / 版本号修正
+
+M9-1_100.UPD · 1.100 · Darkroom 9Lite V1.100
+
 ## V1.1 · Three modes on the power switch
 
 S keeps the Lite SET and INFO screens and film looks. C uses the 1.216 menus and rendering with playback. The timer symbol selects M9D. Auto review stays off and PLAY shows a brief notice.
@@ -10,7 +14,7 @@ C and M9D suspend film, grain, WB shift, DR optimisation, crop, date imprint and
 
 Choose Single, 2 s, 12 s or Continuous in MENU → Drive. In S, open Shooting first. All modes share this setting. Cold starts select Single. A hold requests up to eight frames. Wait for the card light to go out before switching.
 
-**V1.1 ships the tested build unchanged. The updater shows 1.040. Camera and EXIF show V1.04. If you already have V1.04 T3, skip the update.**
+**For V1.1, the updater shows 1.100. Camera and EXIF show V1.100. This build corrects version labels and renews the signature. V1.04 passed testing on an M9. The corrected file has been tested in simulation only.**
 
 ## V1.1 · 一只拨盘，三种拍摄模式
 
@@ -20,7 +24,7 @@ C 和 M9D 暂停胶片、颗粒、白平衡偏移、DR 优化、裁切、日期�
 
 在 MENU 的「拍摄方式」中选择单拍、2 秒、12 秒或连拍，三档共用。S 档先进入「拍摄设置」。冷启动默认单拍，长按最多请求 8 张。等写卡灯熄灭再切档。
 
-**V1.1 沿用实测固件。升级提示为 1.040，机内和 EXIF 显示 V1.04。已安装 V1.04 T3 的用户无需重刷。**
+**V1.1 的升级提示为 1.100，机内及 EXIF 显示 V1.100。此前的 V1.04 已通过 M9 实机测试。本次仅修正版本标识并重新签名，修正版已做模拟验证，尚未单独实机复测。**
 
 ## V1.01
 

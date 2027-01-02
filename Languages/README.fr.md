@@ -3,15 +3,15 @@
 [English](../README.md) · [简体中文](../README.zh-CN.md) · [繁體中文](../Languages/README.zh-TW.md) · [日本語](../Languages/README.ja.md) · [Deutsch](../Languages/README.de.md) · **Français** · [Italiano](../Languages/README.it.md) · [Español](../Languages/README.es.md) · [Русский](../Languages/README.ru.md) · [한국어](../Languages/README.ko.md) · [Português (Brasil)](../Languages/README.pt-BR.md)
 
 **Micrologiciel allégé pour Leica M9, M9-P et M-E (Typ 220)**  
-Y.Zhang · **V1.1 a passé les essais sur un Leica M9**
+Y.Zhang · **V1.04 testée sur M9 · V1.100 vérifiée en simulation**
 
 Darkroom 9Lite est une version allégée de Darkroom 9 v3.31. Elle facilite la prise de vue au quotidien tout en conservant les commandes familières du M9.
 
 Retrouvez les menus gris et le cadre rouge du M9. Réglez la prise de vue avec SET, vérifiez l’objectif et l’espace libre avec INFO. Six rendus de film sont disponibles pour vos JPEG.
 
-**[Site du projet](https://yifanzhang828.github.io/Darkroom-9Lite/fr.html)** · [Installation et utilisation · PDF](../Manuals/Fran%C3%A7ais/Darkroom-9-Lite-V1.1-Installation-and-Use-fr.pdf) · [Comparatif des fonctions · PDF](../Manuals/Fran%C3%A7ais/Darkroom-9-Lite-V1.1-Feature-Comparison-fr.pdf) · [Tous les guides · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Manuals.zip)
+**[Site du projet](https://yifanzhang828.github.io/Darkroom-9Lite/fr.html)** · [Installation et utilisation · PDF](../Manuals/Fran%C3%A7ais/Darkroom-9-Lite-V1.1-Installation-and-Use-fr.pdf) · [Comparatif des fonctions · PDF](../Manuals/Fran%C3%A7ais/Darkroom-9-Lite-V1.1-Feature-Comparison-fr.pdf) · [Tous les guides · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Manuals.zip)
 
-**[↓ Télécharger le micrologiciel · V1.1](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Firmware.zip)** · [Notes de version](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.1) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-SHA256SUMS.txt) · [Vérification hors ligne](../Firmware/VERIFICATION.md)
+**[↓ Télécharger le micrologiciel · V1.1](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Firmware.zip)** · [Notes de version](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.100) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-SHA256SUMS.txt) · [Vérification hors ligne](../Firmware/VERIFICATION.md)
 
 <p><img src="../docs/menu/fr/set.png" alt="Prise en main" width="256"> <img src="../docs/menu/fr/info.png" alt="Kodak Gold 200" width="256"> <img src="../docs/menu/fr/home.png" alt="Menu" width="256"></p>
 
@@ -25,13 +25,13 @@ C et M9D désactivent film, grain, décalage de balance des blancs, DR, recadrag
 
 Dans MENU, choisissez vue par vue, 2 s, 12 s ou rafale. En S, ouvrez les réglages de prise de vue. Les trois modes partagent ce choix. Le démarrage à froid rétablit la vue par vue. Jusqu’à huit vues par appui long. Attendez la fin de l’écriture avant de changer de mode.
 
-**V1.1 reprend le fichier testé. La mise à jour affiche 1.040, le boîtier et les EXIF indiquent V1.04. Aucune mise à jour nécessaire depuis V1.04 T3.**
+**Pour la V1.1, la mise à jour indique 1.100, le boîtier et les EXIF affichent V1.100. Seules la numérotation et la signature changent par rapport à la V1.04 testée sur M9. Le fichier corrigé a été vérifié en simulation uniquement.**
 
 ### Le rendu du film reste visible au zoom
 
 Pendant l’écriture, le zoom et le déplacement dans l’image conservent son rendu. Les six films sont concernés en JPG et DNG + JPG. Si l’aperçu manque de netteté, attendez que le voyant s’éteigne, passez à une autre photo et revenez à la première. La lecture est inchangée en DNG seul ou si la simulation est désactivée.
 
-Les essais de V1.1 sur un Leica M9 sont concluants. Les M9-P et M-E (Typ 220) utilisent le même micrologiciel Leica 1.216. Aucun essai distinct de V1.1 sur ces deux boîtiers n’a été signalé.
+V1.04 testée sur M9 · V1.100 vérifiée en simulation. Les M9-P et M-E (Typ 220) utilisent le même micrologiciel Leica 1.216. Aucun essai distinct de V1.1 sur ces deux boîtiers n’a été signalé.
 
 ## Prise en main
 
@@ -152,7 +152,7 @@ Choisissez Lite pour retrouver vos habitudes, travailler en DNG et donner un ren
 Pour Leica M9, M9-P et M-E (Typ 220). Ne pas installer sur un M-E (Typ 240), un M Monochrom ou tout autre modèle. La mise à jour peut entraîner une perte de données ou empêcher le démarrage. La vérification confirme uniquement l’intégrité du fichier.
 
 **Version et boîtier**  
-La version d’origine porte le numéro 1.216. Lite a sa propre numérotation et affiche 1.040 à la mise à jour. Arrêtez si un autre numéro apparaît ou si l’écran de confirmation manque.
+La version d’origine porte le numéro 1.216. Lite a sa propre numérotation et affiche 1.100 à la mise à jour. Arrêtez si un autre numéro apparaît ou si l’écran de confirmation manque.
 
 Terminez la pellicule virtuelle en cours dans la version complète. Sauvegardez photos et réglages, débranchez le câble USB et chargez la batterie à fond. Conservez à part le micrologiciel d’origine 1.216 vérifié. Préférez une carte SDHC fiable de 8 à 32 Go. Le formatage efface la carte.
 
@@ -160,28 +160,28 @@ Terminez la pellicule virtuelle en cours dans la version complète. Sauvegardez 
 
 Placez les deux ZIP et la liste de contrôle dans le même dossier. Vérifiez les deux archives avant extraction. Le boîtier utilise uniquement le fichier UPD du ZIP du micrologiciel.
 
-[Darkroom-9-Lite-V1.1-Firmware.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Firmware.zip) · [Darkroom-9-Lite-V1.1-Manuals.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Manuals.zip) · [Darkroom-9-Lite-V1.1-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-SHA256SUMS.txt)
+[Darkroom-9-Lite-V1.100-Firmware.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Firmware.zip) · [Darkroom-9-Lite-V1.100-Manuals.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Manuals.zip) · [Darkroom-9-Lite-V1.100-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-SHA256SUMS.txt)
 
 ```text
-sha256sum -c Darkroom-9-Lite-V1.1-SHA256SUMS.txt
-shasum -a 256 -c Darkroom-9-Lite-V1.1-SHA256SUMS.txt
+sha256sum -c Darkroom-9-Lite-V1.100-SHA256SUMS.txt
+shasum -a 256 -c Darkroom-9-Lite-V1.100-SHA256SUMS.txt
 ```
 
-**M9-1_040.UPD · 9,536,700 B · SHA-256**
+**M9-1_100.UPD · 9,536,700 B · SHA-256**
 
-`81eadf1488ea2e67e0f5c2577d701360b8b26ac42ca92bf7c7a15145d3a4e90c`
+`e8a4c89637282d6bf75b5a6f4c0048753d1d72feb7cb93cf43a0113ff79130bf`
 
 **Empreinte de la clé publique · Ed25519 · SHA-256**
 
-`a73c3905dc4df24b164256f3a97cff88c0ada099b6ff95642c2bf2ec26dc2110`
+`51699cad8f68d42a6d76aebdda76ff8e98e972a5cee4cd6c17f8db1aa941943c`
 
-Décompressez l’archive et sélectionnez M9-1_040.UPD dans Start.html. Une fois le fichier vérifié, copiez uniquement ce fichier à la racine de la carte, à côté de DCIM, sans le renommer. Vérifiez la copie et contrôlez l’empreinte de la clé publique auprès d’une source indépendante. En cas d’échec, arrêtez.
+Décompressez l’archive et sélectionnez M9-1_100.UPD dans Start.html. Une fois le fichier vérifié, copiez uniquement ce fichier à la racine de la carte, à côté de DCIM, sans le renommer. Vérifiez la copie et contrôlez l’empreinte de la clé publique auprès d’une source indépendante. En cas d’échec, arrêtez.
 
 Gardez le nom du fichier. Ne placez ni ZIP, ni dossier extrait, ni autre mise à jour à la racine de la carte.
 
 ### Mettre à jour le boîtier
 
-Éjectez la carte, insérez-la dans le boîtier éteint, fermez la semelle et allumez. Vérifiez 1.040 et annulez en cas de doute. Sélectionnez Yes avec Droite et validez avec SET. Ne coupez pas le courant, n’ouvrez pas la semelle et ne retirez pas la carte. Attendez le message de réussite, éteignez le boîtier et attendez l’extinction du voyant rouge. Retirez carte et batterie. Après 10 secondes, remettez uniquement la batterie. Redémarrez et vérifiez Darkroom 9Lite V1.04 dans MENU → Système → Firmware.
+Éjectez la carte, insérez-la dans le boîtier éteint, fermez la semelle et allumez. Vérifiez 1.100 et annulez en cas de doute. Sélectionnez Yes avec Droite et validez avec SET. Ne coupez pas le courant, n’ouvrez pas la semelle et ne retirez pas la carte. Attendez le message de réussite, éteignez le boîtier et attendez l’extinction du voyant rouge. Retirez carte et batterie. Après 10 secondes, remettez uniquement la batterie. Redémarrez et vérifiez Darkroom 9Lite V1.100 dans MENU → Système → Firmware.
 
 ### Après le redémarrage
 
@@ -216,11 +216,11 @@ SHA-256 · `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4`
 | 한국어 | [README](../Languages/README.ko.md) | [프로젝트 사이트](https://yifanzhang828.github.io/Darkroom-9Lite/ko.html) | [설치 및 사용 설명서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-Lite-V1.1-Installation-and-Use-ko.pdf) | [기능 비교 안내서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-Lite-V1.1-Feature-Comparison-ko.pdf) |
 | Português (Brasil) | [README](../Languages/README.pt-BR.md) | [Site do projeto](https://yifanzhang828.github.io/Darkroom-9Lite/pt-BR.html) | [Instalação e uso](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-Lite-V1.1-Installation-and-Use-pt-BR.pdf) | [Comparação de recursos](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-Lite-V1.1-Feature-Comparison-pt-BR.pdf) |
 
-[22 PDF · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Manuals.zip) · [Sommaire](../Manuals/README.md) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-SHA256SUMS.txt)
+[22 PDF · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Manuals.zip) · [Sommaire](../Manuals/README.md) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-SHA256SUMS.txt)
 
 ## Vérifications
 
-Les essais de V1.1 sur un Leica M9 sont concluants. Les M9-P et M-E (Typ 220) utilisent le même micrologiciel Leica 1.216. Aucun essai distinct de V1.1 sur ces deux boîtiers n’a été signalé.
+V1.04 testée sur M9 · V1.100 vérifiée en simulation. Les M9-P et M-E (Typ 220) utilisent le même micrologiciel Leica 1.216. Aucun essai distinct de V1.1 sur ces deux boîtiers n’a été signalé.
 
 Le site et le guide reproduisent les écrans du simulateur. Les exemples comparent les traitements d’une même image. La réponse du capteur et des films reste à vérifier sur le terrain.
 

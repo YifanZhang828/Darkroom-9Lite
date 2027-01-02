@@ -3,15 +3,15 @@
 [English](../README.md) · [简体中文](../README.zh-CN.md) · [繁體中文](../Languages/README.zh-TW.md) · [日本語](../Languages/README.ja.md) · [Deutsch](../Languages/README.de.md) · [Français](../Languages/README.fr.md) · [Italiano](../Languages/README.it.md) · [Español](../Languages/README.es.md) · [Русский](../Languages/README.ru.md) · **한국어** · [Português (Brasil)](../Languages/README.pt-BR.md)
 
 **라이카 M9, M9-P 및 M-E (Typ 220)용 경량 펌웨어**  
-Y.Zhang · **V1.1은 라이카 M9 실기 테스트를 통과했습니다**
+Y.Zhang · **V1.04는 M9 실기 검증, V1.100은 시뮬레이터 검증**
 
 Darkroom 9Lite는 Darkroom 9 v3.31의 기능을 간추린 경량 버전입니다. M9의 익숙한 조작감을 유지하면서 일상 촬영을 더 편하게 다듬었습니다.
 
 기존의 회색 메뉴와 빨간 선택 테두리를 유지했습니다. SET으로 촬영 설정을 바꾸고 INFO로 렌즈와 남은 용량을 확인하세요. JPEG 촬영 시 여섯 가지 필름 효과를 자유롭게 선택할 수 있습니다.
 
-**[프로젝트 사이트](https://yifanzhang828.github.io/Darkroom-9Lite/ko.html)** · [설치 및 사용 설명서 · PDF](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-Lite-V1.1-Installation-and-Use-ko.pdf) · [기능 비교 안내서 · PDF](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-Lite-V1.1-Feature-Comparison-ko.pdf) · [전체 설명서 · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Manuals.zip)
+**[프로젝트 사이트](https://yifanzhang828.github.io/Darkroom-9Lite/ko.html)** · [설치 및 사용 설명서 · PDF](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-Lite-V1.1-Installation-and-Use-ko.pdf) · [기능 비교 안내서 · PDF](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-Lite-V1.1-Feature-Comparison-ko.pdf) · [전체 설명서 · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Manuals.zip)
 
-**[↓ 펌웨어 다운로드 · V1.1](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Firmware.zip)** · [출시 정보](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.1) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-SHA256SUMS.txt) · [오프라인 검증](../Firmware/VERIFICATION.md)
+**[↓ 펌웨어 다운로드 · V1.1](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Firmware.zip)** · [출시 정보](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.100) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-SHA256SUMS.txt) · [오프라인 검증](../Firmware/VERIFICATION.md)
 
 <p><img src="../docs/menu/ko/set.png" alt="시작하기" width="256"> <img src="../docs/menu/ko/info.png" alt="Kodak Gold 200" width="256"> <img src="../docs/menu/ko/home.png" alt="메뉴" width="256"></p>
 
@@ -25,13 +25,13 @@ C와 M9D에서는 필름, 입자, WB 미세 조정, DR, 자르기, 날짜 인쇄
 
 MENU에서 단사, 2초, 12초 또는 연사를 선택합니다. S에서는 촬영 설정을 먼저 엽니다. 세 모드가 설정을 공유합니다. 완전히 다시 켜면 단사로 시작합니다. 길게 누르면 최대 8장을 요청합니다. 기록을 마친 뒤 전환하세요.
 
-**V1.1은 실기 테스트를 거친 파일을 그대로 사용합니다. 업데이트 화면은 1.040, 카메라와 EXIF는 V1.04로 표시됩니다. V1.04 T3 사용자는 다시 설치할 필요가 없습니다.**
+**V1.1 업데이트 화면에는 1.100, 카메라와 EXIF에는 V1.100이 표시됩니다. M9 실기 테스트를 거친 V1.04에서 버전 표기와 서명만 변경했습니다. 수정 파일은 시뮬레이터에서만 검증했습니다.**
 
 ### 확대 재생 중에도 필름 효과 유지
 
 카드에 기록하는 동안 사진을 확대하거나 화면을 이동해도 해당 사진의 필름 효과가 유지됩니다. JPG와 DNG + JPG에서 여섯 가지 필름 모두 지원합니다. 미리보기가 흐리게 보이면 표시등이 꺼진 후 다른 사진으로 이동했다가 돌아와 세부를 확인하세요. DNG 단독 촬영과 필름 효과를 끈 사진의 재생 방식은 그대로입니다.
 
-V1.1은 라이카 M9 실기 테스트를 통과했습니다. M9-P와 M-E (Typ 220)는 M9와 같은 라이카 펌웨어 1.216을 사용합니다. 두 기종의 V1.1 실기 테스트 결과는 아직 별도로 보고되지 않았습니다.
+V1.04는 M9 실기 검증, V1.100은 시뮬레이터 검증. M9-P와 M-E (Typ 220)는 M9와 같은 라이카 펌웨어 1.216을 사용합니다. 두 기종의 V1.1 실기 테스트 결과는 아직 별도로 보고되지 않았습니다.
 
 ## 시작하기
 
@@ -152,7 +152,7 @@ SET → 더보기 → 렌즈 EXIF. 기록을 켜고 제조사, 초점 거리, �
 Leica M9, M9-P, M-E (Typ 220)용입니다. M-E (Typ 240), M Monochrom 및 다른 기종에는 설치하지 마세요. 업데이트 중 데이터 손실이나 부팅 오류가 발생할 수 있습니다. 검증은 파일 무결성만 확인합니다.
 
 **버전과 카메라**  
-기본 펌웨어는 1.216입니다. Lite는 자체 버전 번호를 사용하며 업데이트 화면에 1.040이 표시됩니다. 다른 번호가 보이거나 확인 화면이 나오지 않으면 중단하세요.
+기본 펌웨어는 1.216입니다. Lite는 자체 버전 번호를 사용하며 업데이트 화면에 1.100이 표시됩니다. 다른 번호가 보이거나 확인 화면이 나오지 않으면 중단하세요.
 
 일반판에서 사용 중인 가상 필름을 끝까지 촬영하세요. 사진과 설정을 백업하고 USB를 분리한 뒤 배터리를 완전히 충전하세요. 검증한 정품 1.216 펌웨어를 별도로 보관하세요. 신뢰할 수 있는 SDHC 카드(권장 8~32 GB)를 준비하세요. 포맷하면 모든 데이터가 삭제됩니다.
 
@@ -160,28 +160,28 @@ Leica M9, M9-P, M-E (Typ 220)용입니다. M-E (Typ 240), M Monochrom 및 다른
 
 두 ZIP과 체크섬 파일을 같은 폴더에 저장합니다. 압축을 풀기 전에 두 ZIP을 모두 검증합니다. 카메라에는 펌웨어 ZIP에 들어 있는 UPD만 필요합니다.
 
-[Darkroom-9-Lite-V1.1-Firmware.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Firmware.zip) · [Darkroom-9-Lite-V1.1-Manuals.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Manuals.zip) · [Darkroom-9-Lite-V1.1-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-SHA256SUMS.txt)
+[Darkroom-9-Lite-V1.100-Firmware.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Firmware.zip) · [Darkroom-9-Lite-V1.100-Manuals.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Manuals.zip) · [Darkroom-9-Lite-V1.100-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-SHA256SUMS.txt)
 
 ```text
-sha256sum -c Darkroom-9-Lite-V1.1-SHA256SUMS.txt
-shasum -a 256 -c Darkroom-9-Lite-V1.1-SHA256SUMS.txt
+sha256sum -c Darkroom-9-Lite-V1.100-SHA256SUMS.txt
+shasum -a 256 -c Darkroom-9-Lite-V1.100-SHA256SUMS.txt
 ```
 
-**M9-1_040.UPD · 9,536,700 B · SHA-256**
+**M9-1_100.UPD · 9,536,700 B · SHA-256**
 
-`81eadf1488ea2e67e0f5c2577d701360b8b26ac42ca92bf7c7a15145d3a4e90c`
+`e8a4c89637282d6bf75b5a6f4c0048753d1d72feb7cb93cf43a0113ff79130bf`
 
 **공개 키 지문 · Ed25519 · SHA-256**
 
-`a73c3905dc4df24b164256f3a97cff88c0ada099b6ff95642c2bf2ec26dc2110`
+`51699cad8f68d42a6d76aebdda76ff8e98e972a5cee4cd6c17f8db1aa941943c`
 
-압축을 풀고 Start.html에서 M9-1_040.UPD를 선택하세요. 검증에 성공하면 이름을 바꾸지 말고 이 파일만 카드의 최상위 폴더에 DCIM과 나란히 복사하세요. 카드의 파일도 검증하고 공개 키 지문은 별도 경로로 대조하세요. 검증에 실패하면 중단하세요.
+압축을 풀고 Start.html에서 M9-1_100.UPD를 선택하세요. 검증에 성공하면 이름을 바꾸지 말고 이 파일만 카드의 최상위 폴더에 DCIM과 나란히 복사하세요. 카드의 파일도 검증하고 공개 키 지문은 별도 경로로 대조하세요. 검증에 실패하면 중단하세요.
 
 원래 파일 이름을 유지하세요. 카드 최상위 폴더에는 ZIP, 압축을 푼 폴더나 여러 업데이트 파일을 두지 마세요.
 
 ### 카메라 업데이트
 
-카드를 안전하게 꺼내 전원을 끈 카메라에 넣고 밑판을 닫은 후 켜세요. 1.040을 확인하고 이상하면 취소하세요. 오른쪽 키로 Yes를 선택하고 SET을 누르세요. 업데이트 중 전원을 끄거나 밑판을 열거나 카드를 빼지 마세요. 성공 안내가 뜨면 전원을 끄고 빨간 불이 꺼진 뒤 카드와 배터리를 빼세요. 10초 후 배터리만 넣고 켜세요. MENU → 시스템 → 펌웨어에서 Darkroom 9Lite V1.04를 확인하세요.
+카드를 안전하게 꺼내 전원을 끈 카메라에 넣고 밑판을 닫은 후 켜세요. 1.100을 확인하고 이상하면 취소하세요. 오른쪽 키로 Yes를 선택하고 SET을 누르세요. 업데이트 중 전원을 끄거나 밑판을 열거나 카드를 빼지 마세요. 성공 안내가 뜨면 전원을 끄고 빨간 불이 꺼진 뒤 카드와 배터리를 빼세요. 10초 후 배터리만 넣고 켜세요. MENU → 시스템 → 펌웨어에서 Darkroom 9Lite V1.100를 확인하세요.
 
 ### 재시작 후 확인
 
@@ -216,11 +216,11 @@ SHA-256 · `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4`
 | 한국어 | [README](../Languages/README.ko.md) | [프로젝트 사이트](https://yifanzhang828.github.io/Darkroom-9Lite/ko.html) | [설치 및 사용 설명서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-Lite-V1.1-Installation-and-Use-ko.pdf) | [기능 비교 안내서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-Lite-V1.1-Feature-Comparison-ko.pdf) |
 | Português (Brasil) | [README](../Languages/README.pt-BR.md) | [Site do projeto](https://yifanzhang828.github.io/Darkroom-9Lite/pt-BR.html) | [Instalação e uso](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-Lite-V1.1-Installation-and-Use-pt-BR.pdf) | [Comparação de recursos](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-Lite-V1.1-Feature-Comparison-pt-BR.pdf) |
 
-[22 PDF · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Manuals.zip) · [목차](../Manuals/README.md) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-SHA256SUMS.txt)
+[22 PDF · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Manuals.zip) · [목차](../Manuals/README.md) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-SHA256SUMS.txt)
 
 ## 검증 범위
 
-V1.1은 라이카 M9 실기 테스트를 통과했습니다. M9-P와 M-E (Typ 220)는 M9와 같은 라이카 펌웨어 1.216을 사용합니다. 두 기종의 V1.1 실기 테스트 결과는 아직 별도로 보고되지 않았습니다.
+V1.04는 M9 실기 검증, V1.100은 시뮬레이터 검증. M9-P와 M-E (Typ 220)는 M9와 같은 라이카 펌웨어 1.216을 사용합니다. 두 기종의 V1.1 실기 테스트 결과는 아직 별도로 보고되지 않았습니다.
 
 웹사이트와 설명서에는 시뮬레이터 화면이 실려 있습니다. 예시는 같은 입력의 처리 차이를 보여 줍니다. 센서와 필름의 반응은 실제 촬영으로 확인해야 합니다.
 

@@ -3,15 +3,15 @@
 **English** · [简体中文](README.zh-CN.md) · [繁體中文](Languages/README.zh-TW.md) · [日本語](Languages/README.ja.md) · [Deutsch](Languages/README.de.md) · [Français](Languages/README.fr.md) · [Italiano](Languages/README.it.md) · [Español](Languages/README.es.md) · [Русский](Languages/README.ru.md) · [한국어](Languages/README.ko.md) · [Português (Brasil)](Languages/README.pt-BR.md)
 
 **Lightweight firmware for Leica M9, M9-P and M-E (Typ 220)**  
-Y.Zhang · **V1.1 passed testing on a Leica M9**
+Y.Zhang · **M9 hardware test on V1.04 · V1.100 verified in simulation**
 
 Darkroom 9Lite is a streamlined edition of Darkroom 9 v3.31. It keeps the M9’s familiar controls and makes everyday shooting easier.
 
 Keep the familiar grey menus and red selection frame. Press SET to change shooting settings, INFO to check the lens and card. Choose from six film looks whenever you want a different JPEG.
 
-**[Project site](https://yifanzhang828.github.io/Darkroom-9Lite/)** · [Installation and use · PDF](Manuals/English/Darkroom-9-Lite-V1.1-Installation-and-Use-en.pdf) · [Feature comparison · PDF](Manuals/English/Darkroom-9-Lite-V1.1-Feature-Comparison-en.pdf) · [All manuals · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Manuals.zip)
+**[Project site](https://yifanzhang828.github.io/Darkroom-9Lite/)** · [Installation and use · PDF](Manuals/English/Darkroom-9-Lite-V1.1-Installation-and-Use-en.pdf) · [Feature comparison · PDF](Manuals/English/Darkroom-9-Lite-V1.1-Feature-Comparison-en.pdf) · [All manuals · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Manuals.zip)
 
-**[↓ Download firmware · V1.1](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Firmware.zip)** · [Release notes](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.1) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-SHA256SUMS.txt) · [Offline check](Firmware/VERIFICATION.md)
+**[↓ Download firmware · V1.1](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Firmware.zip)** · [Release notes](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.100) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-SHA256SUMS.txt) · [Offline check](Firmware/VERIFICATION.md)
 
 <p><img src="docs/menu/en/set.png" alt="Quick start" width="256"> <img src="docs/menu/en/info.png" alt="Kodak Gold 200" width="256"> <img src="docs/menu/en/home.png" alt="Menu" width="256"></p>
 
@@ -25,13 +25,13 @@ C and M9D suspend film, grain, WB shift, DR optimisation, crop, date imprint and
 
 Choose Single, 2 s, 12 s or Continuous in MENU → Drive. In S, open Shooting first. All modes share this setting. Cold starts select Single. A hold requests up to eight frames. Wait for the card light to go out before switching.
 
-**V1.1 ships the tested build unchanged. The updater shows 1.040. Camera and EXIF show V1.04. If you already have V1.04 T3, skip the update.**
+**For V1.1, the updater shows 1.100. Camera and EXIF show V1.100. This build corrects version labels and renews the signature. V1.04 passed testing on an M9. The corrected file has been tested in simulation only.**
 
 ### Film looks stay visible when you zoom in
 
 Zooming or panning while the card light is on now keeps the look of that frame. This works with all six looks in JPG and DNG + JPG. The preview may appear soft. For fine detail, wait for the light to go out, switch to another image and return. DNG-only playback and photos taken with film simulation off work as before.
 
-V1.1 passed testing on a Leica M9. The M9-P and M-E (Typ 220) use the same Leica 1.216 firmware. Separate V1.1 camera tests have yet to be reported for those two bodies.
+M9 hardware test on V1.04 · V1.100 verified in simulation. The M9-P and M-E (Typ 220) use the same Leica 1.216 firmware. Separate V1.1 camera tests have yet to be reported for those two bodies.
 
 ## Quick start
 
@@ -152,7 +152,7 @@ Choose Lite for familiar controls, frequent DNG shooting and occasional film JPE
 For Leica M9, M9-P and M-E (Typ 220). Do not install on M-E (Typ 240), M Monochrom or any other model. Updating can cause data loss or prevent startup. Verification confirms file integrity only.
 
 **Version and camera**  
-Factory firmware is 1.216. Lite uses its own numbering and the updater shows 1.040. Stop if another number appears or the confirmation screen is missing.
+Factory firmware is 1.216. Lite uses its own numbering and the updater shows 1.100. Stop if another number appears or the confirmation screen is missing.
 
 If you are moving from the full edition, finish any active roll first. Back up photos and settings, disconnect USB and fully charge the battery. Keep a verified factory 1.216 file separately. Use a reliable SDHC card, preferably 8-32 GB. Formatting erases the card.
 
@@ -160,28 +160,28 @@ If you are moving from the full edition, finish any active roll first. Back up p
 
 Download both ZIPs and the checksum file to one folder. Verify both archives before extracting. The installer uses the UPD in the firmware ZIP.
 
-[Darkroom-9-Lite-V1.1-Firmware.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Firmware.zip) · [Darkroom-9-Lite-V1.1-Manuals.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Manuals.zip) · [Darkroom-9-Lite-V1.1-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-SHA256SUMS.txt)
+[Darkroom-9-Lite-V1.100-Firmware.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Firmware.zip) · [Darkroom-9-Lite-V1.100-Manuals.zip](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Manuals.zip) · [Darkroom-9-Lite-V1.100-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-SHA256SUMS.txt)
 
 ```text
-sha256sum -c Darkroom-9-Lite-V1.1-SHA256SUMS.txt
-shasum -a 256 -c Darkroom-9-Lite-V1.1-SHA256SUMS.txt
+sha256sum -c Darkroom-9-Lite-V1.100-SHA256SUMS.txt
+shasum -a 256 -c Darkroom-9-Lite-V1.100-SHA256SUMS.txt
 ```
 
-**M9-1_040.UPD · 9,536,700 B · SHA-256**
+**M9-1_100.UPD · 9,536,700 B · SHA-256**
 
-`81eadf1488ea2e67e0f5c2577d701360b8b26ac42ca92bf7c7a15145d3a4e90c`
+`e8a4c89637282d6bf75b5a6f4c0048753d1d72feb7cb93cf43a0113ff79130bf`
 
 **Public key fingerprint · Ed25519 · SHA-256**
 
-`a73c3905dc4df24b164256f3a97cff88c0ada099b6ff95642c2bf2ec26dc2110`
+`51699cad8f68d42a6d76aebdda76ff8e98e972a5cee4cd6c17f8db1aa941943c`
 
-Extract the package. In Start.html select the extracted M9-1_040.UPD. After it passes, copy only that firmware file to the root of the card alongside DCIM. Keep its name. Check the copy on the card and compare the public key fingerprint with an independent source. Stop if verification fails.
+Extract the package. In Start.html select the extracted M9-1_100.UPD. After it passes, copy only that firmware file to the root of the card alongside DCIM. Keep its name. Check the copy on the card and compare the public key fingerprint with an independent source. Stop if verification fails.
 
 Keep the original filename. Keep ZIP files, extracted folders and additional updates off the card root.
 
 ### Update the camera
 
-Eject safely. With the camera off, insert the card, secure the baseplate and switch on. Check for 1.040 and cancel any unexpected prompt. To confirm, press Right to select Yes and press SET. Never interrupt power, open the baseplate or remove the card during the update. Wait for explicit success, switch off as prompted and wait for the red light to go out. Remove the card and battery, wait 10 seconds, then refit only the battery. Restart and check Darkroom 9Lite V1.04 in MENU → System → Firmware.
+Eject safely. With the camera off, insert the card, secure the baseplate and switch on. Check for 1.100 and cancel any unexpected prompt. To confirm, press Right to select Yes and press SET. Never interrupt power, open the baseplate or remove the card during the update. Wait for explicit success, switch off as prompted and wait for the red light to go out. Remove the card and battery, wait 10 seconds, then refit only the battery. Restart and check Darkroom 9Lite V1.100 in MENU → System → Firmware.
 
 ### After restart
 
@@ -216,11 +216,11 @@ SHA-256 · `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4`
 | 한국어 | [README](Languages/README.ko.md) | [프로젝트 사이트](https://yifanzhang828.github.io/Darkroom-9Lite/ko.html) | [설치 및 사용 설명서](Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-Lite-V1.1-Installation-and-Use-ko.pdf) | [기능 비교 안내서](Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-Lite-V1.1-Feature-Comparison-ko.pdf) |
 | Português (Brasil) | [README](Languages/README.pt-BR.md) | [Site do projeto](https://yifanzhang828.github.io/Darkroom-9Lite/pt-BR.html) | [Instalação e uso](Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-Lite-V1.1-Installation-and-Use-pt-BR.pdf) | [Comparação de recursos](Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-Lite-V1.1-Feature-Comparison-pt-BR.pdf) |
 
-[22 PDF · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-Manuals.zip) · [Contents](Manuals/README.md) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.1/Darkroom-9-Lite-V1.1-SHA256SUMS.txt)
+[22 PDF · ZIP](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-Manuals.zip) · [Contents](Manuals/README.md) · [SHA-256](https://github.com/YifanZhang828/Darkroom-9Lite/releases/download/v1.100/Darkroom-9-Lite-V1.100-SHA256SUMS.txt)
 
 ## Test coverage
 
-V1.1 passed testing on a Leica M9. The M9-P and M-E (Typ 220) use the same Leica 1.216 firmware. Separate V1.1 camera tests have yet to be reported for those two bodies.
+M9 hardware test on V1.04 · V1.100 verified in simulation. The M9-P and M-E (Typ 220) use the same Leica 1.216 firmware. Separate V1.1 camera tests have yet to be reported for those two bodies.
 
 The site and guide use simulator screens. The photo examples show processing on the same input. They do not establish how a sensor or a film stock will respond in the field.
 
