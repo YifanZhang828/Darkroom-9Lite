@@ -120,3 +120,5 @@ html:not(.js) .nojs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));g
 .revision h2{font-size:clamp(1.35rem,2.05vw,1.82rem);letter-spacing:-.02em;line-height:1.28;margin:8px 0 0}
 .revision p{margin:0;color:var(--dim);line-height:1.72}
 @media(max-width:760px){.revision{grid-template-columns:1fr;gap:12px;padding:22px 0 26px}}
+
+#modes p+p{margin-top:.85em}#modes p strong{color:var(--ink)}

@@ -1,6 +1,6 @@
 # Credits
 
-**Darkroom 9Lite V1.01 by Y.Zhang** · Leica M9 / M9-P / M-E (Typ 220) · [Terms of use](../LICENSE)
+**Darkroom 9Lite V1.1 by Y.Zhang** · Leica M9 / M9-P / M-E (Typ 220) · [Terms of use](../LICENSE)
 
 Darkroom 9Lite is a streamlined edition of Darkroom 9 v3.31. It keeps the M9’s familiar controls and makes everyday shooting easier.
 

@@ -1,29 +1,49 @@
-# Darkroom 9Lite V1.01 · Verification and test coverage
+# Darkroom 9Lite V1.1 · Verification and test coverage
 
-V1.01 passed testing on a Leica M9. The M9-P and M-E (Typ 220) use the same Leica 1.216 firmware. Separate V1.01 camera tests have yet to be reported for those two bodies.
+## V1.1 · Three modes on the power switch
+
+S keeps the Lite SET and INFO screens and film looks. C uses the 1.216 menus and rendering with playback. The timer symbol selects M9D. Auto review stays off and PLAY shows a brief notice.
+
+C and M9D suspend film, grain, WB shift, DR optimisation, crop, date imprint and custom lens EXIF. Return to S to resume your Lite settings.
+
+Choose Single, 2 s, 12 s or Continuous in MENU → Drive. In S, open Shooting first. All modes share this setting. Cold starts select Single. A hold requests up to eight frames. Wait for the card light to go out before switching.
+
+**V1.1 ships the tested build unchanged. The updater shows 1.040. Camera and EXIF show V1.04. If you already have V1.04 T3, skip the update.**
+
+## V1.1 · 一只拨盘，三种拍摄模式
+
+S 使用 Lite 的 SET、INFO 和胶片功能。C 恢复 1.216 的菜单和成像方式，支持回放。自拍图标进入 M9D，拍后不自动回放，按 PLAY 会短暂提示「M9D 回放关闭」。
+
+C 和 M9D 暂停胶片、颗粒、白平衡偏移、DR 优化、裁切、日期后背和自定义镜头 EXIF。回到 S 即可沿用 Lite 设置。
+
+在 MENU 的「拍摄方式」中选择单拍、2 秒、12 秒或连拍，三档共用。S 档先进入「拍摄设置」。冷启动默认单拍，长按最多请求 8 张。等写卡灯熄灭再切档。
+
+**V1.1 沿用实测固件。升级提示为 1.040，机内和 EXIF 显示 V1.04。已安装 V1.04 T3 的用户无需重刷。**
+
+V1.1 passed testing on a Leica M9. The M9-P and M-E (Typ 220) use the same Leica 1.216 firmware. Separate V1.1 camera tests have yet to be reported for those two bodies.
 
 For Leica M9, M9-P and M-E (Typ 220). Do not install on M-E (Typ 240), M Monochrom or any other model. Updating can cause data loss or prevent startup. Verification confirms file integrity only.
 
-Extract the ZIP and compare the SHA-256 and key fingerprint with the release notes. Check the fingerprint against a separately trusted record. Start.html verifies size, SHA-256 and the Ed25519 signature locally. Select the extracted file first. After a pass, copy only M9-1_010.UPD to the card root, then select the copy on the card. Check the path yourself. The browser cannot identify the storage device.
+Extract the ZIP and compare the SHA-256 and key fingerprint with the release notes. Check the fingerprint against a separately trusted record. Start.html verifies size, SHA-256 and the Ed25519 signature locally. Select the extracted file first. After a pass, copy only M9-1_040.UPD to the card root, then select the copy on the card. Check the path yourself. The browser cannot identify the storage device.
 
-M9-1_010.UPD · 9,530,244 B · SHA-256
+M9-1_040.UPD · 9,536,700 B · SHA-256
 
-2781c02fb28039270ad388a1e025149c1e281d962524c83d8aad6cc733078ee2
+81eadf1488ea2e67e0f5c2577d701360b8b26ac42ca92bf7c7a15145d3a4e90c
 
 Ed25519 fingerprint (SHA-256 of the raw 32-byte public key)
 
-fab1eaba1aa2e9af4c5570c056071a8d32e750122736c4c30c8e5f76e25bd5c5
+a73c3905dc4df24b164256f3a97cff88c0ada099b6ff95642c2bf2ec26dc2110
 
 Command-line alternative with Python 3 and cryptography. Replace the example card path with the real path.
 
     python3 verify_firmware.py
-    python3 verify_firmware.py "/Volumes/LEICA/M9-1_010.UPD"
+    python3 verify_firmware.py "/Volumes/LEICA/M9-1_040.UPD"
 
 OpenSSL 3 · Ed25519
 
-    openssl pkeyutl -verify -pubin -inkey Signatures/PublicKey.pem -sigfile Signatures/M9-1_010.UPD.sig -rawin -in M9-1_010.UPD
+    openssl pkeyutl -verify -pubin -inkey Signatures/PublicKey.pem -sigfile Signatures/M9-1_040.UPD.sig -rawin -in M9-1_040.UPD
 
-Stop on any verification failure, if the model differs or if the target is not 1.010. Never rename an update to force installation.
+Stop on any verification failure, if the model differs or if the target is not 1.040. Never rename an update to force installation.
 
 Leica 1.216 · M9-1_216.UPD · SHA-256
 
@@ -33,4 +53,4 @@ https://leica-camera.com/sites/default/files/m9-1_216.upd
 
 Zooming or panning while the card light is on now keeps the look of that frame. This works with all six looks in JPG and DNG + JPG. The preview may appear soft. For fine detail, wait for the light to go out, switch to another image and return. DNG-only playback and photos taken with film simulation off work as before.
 
-Simulator checks covered the version screens in 11 languages, zoom and pan with all six looks, and virtual upgrades and rollbacks between V1.01, V1.000 and Leica 1.216. The zoom tests used a diagnostic chart and simulated pending writes. Version and update screens are from V1.01. Unchanged screens and sample images are from the V1.000 simulator. These tests cannot guarantee SD card performance or recovery after a power failure. Display in Photoshop or Camera Raw has not been independently checked.
+Simulator coverage includes upgrade and rollback with 1.216, V1.01 and V1.03 T2, switch changes, playback and WB isolation. The firmware screen is from this build. Other illustrations may show earlier versions. SD performance and recovery after power loss cannot be guaranteed.
