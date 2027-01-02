@@ -2,13 +2,33 @@
 
 Y.Zhang
 
-## [V1.10 · Recommended download](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.100)
+## [V1.11](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.11) · Softer film tones · V1.10 → V1.11
 
-The recommended release returns to build 1.100 for its original date imprint. This is the same signed file previously distributed as V1.1. V1.11 remains available in the release history.
+Shadows retain more texture, midtone contrast is gentler and highlights roll off more gradually. Strong colours are more restrained. Each film keeps its own palette. All six looks have been retuned. HDF uses fewer calculations. DNG raw pixels and the V1.10 date imprint are unchanged.
 
-默认下载恢复为 V1.10（机内显示 1.100），保留原版日期印字效果。沿用原 V1.1 的版本号修正版，固件文件未改动。
+**Tested on a Leica M9 by Y.Zhang**
 
-## [V1.11](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.110) · Date imprint
+M9-1_110.UPD
+
+Both builds show 1.110 on the camera. Use the [current V1.11 package](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.11) and check the UPD SHA-256.
+
+新旧两版机内都显示 1.110。请下载本页顶部的新版，核对 UPD 文件的 SHA-256。
+
+`f74238b1d30b261baea16783cb8784e1c024f9c28b66bc9b91e113575fb1859d`
+
+V1.11 · 胶片影调更柔和
+
+暗部保留更多纹理，中间调反差降低，亮部过渡更自然。鲜艳颜色适当收敛，保留每款胶片的色彩特点。 六款胶片全部重调。HDF 高光柔化减少了计算量，DNG 原始像素不变。保留 V1.10 的日期后背效果。
+
+**Y.Zhang 已在徕卡 M9 上实机测试通过**
+
+## [V1.10 · Previous stable release](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.100)
+
+This release returned to build 1.100 for its original date imprint. This is the same signed file previously distributed as V1.1. 
+
+当时恢复为 V1.10（机内显示 1.100），保留原版日期印字效果。沿用原 V1.1 的版本号修正版，固件文件未改动。
+
+## [V1.11 · Archived date imprint build](https://github.com/YifanZhang828/Darkroom-9Lite/releases/tag/v1.110) · Date imprint
 
 A narrower glow leaves more detail between the digits. The fix also removes the orange band that could appear behind long dates. The existing date formats and controls are unchanged.
 
