@@ -1,5 +1,5 @@
 576daa819f2d523f3121d27fd0995e88b94154c480573245083b3adb7ab92400  Darkroom-9-Lite-V1.110-Firmware.zip
-a1969465dcf81b6ca01efae869bcc98bdd834d4dfbee849df6e3dcded45f65d3  Darkroom-9-Lite-V1.110-Manuals.zip
+6ee6c1be39e0ba31d05ed4b2908900de8ad72adb7bcbfcc40657a0f62c425e04  Darkroom-9-Lite-V1.110-Manuals.zip
 # Save the two ZIP archives and this file in one folder.
 # sha256sum -c Darkroom-9-Lite-V1.110-SHA256SUMS.txt
 # shasum -a 256 -c Darkroom-9-Lite-V1.110-SHA256SUMS.txt

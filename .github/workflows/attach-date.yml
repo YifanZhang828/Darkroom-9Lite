@@ -26,8 +26,8 @@ jobs:
             echo "$checksum  $name" | sha256sum --check -
           }
           fetch "Firmware/Darkroom-9-Lite-V1.110-Firmware.zip" "576daa819f2d523f3121d27fd0995e88b94154c480573245083b3adb7ab92400"
-          fetch "Manuals/Darkroom-9-Lite-V1.110-Manuals.zip" "a1969465dcf81b6ca01efae869bcc98bdd834d4dfbee849df6e3dcded45f65d3"
-          fetch "Firmware/Darkroom-9-Lite-V1.110-SHA256SUMS.txt" "117c4e2d8c2a82e2871907238e056f511609bb8fafe51fa3b19602c1c42fcc89"
+          fetch "Manuals/Darkroom-9-Lite-V1.110-Manuals.zip" "6ee6c1be39e0ba31d05ed4b2908900de8ad72adb7bcbfcc40657a0f62c425e04"
+          fetch "Firmware/Darkroom-9-Lite-V1.110-SHA256SUMS.txt" "6f38afa5039d73061dd5b8fd5022c2d9b3a6a155057dc8822626e132378f7ab9"
           sha256sum --check Darkroom-9-Lite-V1.110-SHA256SUMS.txt
           for file in Darkroom-9-Lite-V1.110-{Firmware.zip,Manuals.zip,SHA256SUMS.txt}; do
             digest="sha256:$(sha256sum "$file" | cut -d' ' -f1)"
